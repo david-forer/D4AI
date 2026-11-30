@@ -109,4 +109,4 @@ The prerequisite is the same as for any AI operations project: a single system o
 
 [An AI readiness audit maps your current sales operations against what's possible, and prioritizes where to start.](/ai-readiness-and-ai-audits)
 
-*Related reading: [AI Automation Stack for Small Businesses](/blog/ai-automation-stack-for-small-businesses) | [Scaling a Business with AI Instead of Hiring](/blog/scaling-a-business-with-ai-instead-of-hiring) | [Best AI Tools for Business Operations](/blog/best-ai-tools-for-business-operations)*
+*Related reading: [AI Automation Stack for Small Businesses](/blog/ai-automation-stack-for-small-businesses) | [Why Hiring More People Does Not Fix an Operations Problem](/blog/hiring-more-people-doesnt-fix-operations) | [Best AI Tools for Business Operations](/blog/best-ai-tools-for-business-operations)*

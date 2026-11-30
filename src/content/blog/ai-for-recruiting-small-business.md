@@ -104,7 +104,7 @@ A founder can put this in place in 5 working days before the next role opens.
 4. Day 4: draft a job post with AI and cut every requirement you cannot tie to a task.
 5. Day 5: send your size, your hiring locations and your tool list to an employment lawyer and ask the questions in the table above.
 
-If the hire is being made to cover routine work, check first whether the work needs a person at all. [Scaling a business with AI instead of hiring](/blog/scaling-a-business-with-ai-instead-of-hiring) covers that decision. For how hiring connects to capacity, payroll and the rest of the back office, see the [AI-powered back office design guide](/blog/ai-powered-back-office-design-guide).
+If the hire is being made to cover routine work, check first whether the work needs a person at all. [Why Hiring More People Does Not Fix an Operations Problem](/blog/hiring-more-people-doesnt-fix-operations) covers that decision. For how hiring connects to capacity, payroll and the rest of the back office, see the [AI-powered back office design guide](/blog/ai-powered-back-office-design-guide).
 
 ## Frequently Asked Questions
 

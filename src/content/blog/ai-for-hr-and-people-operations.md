@@ -108,7 +108,7 @@ Before hiring, the question should be whether the capacity constraint is a judgm
 
 AI-powered capacity analysis makes this distinction clearer. When you can see where time is going, you can identify how much of the hiring pressure is driven by execution work that could be systematized versus judgment work that requires another human.
 
-[For a deeper exploration of this decision: Scaling a Business with AI Instead of Hiring.](/blog/scaling-a-business-with-ai-instead-of-hiring)
+[For a deeper exploration of this decision: Why Hiring More People Does Not Fix an Operations Problem.](/blog/hiring-more-people-doesnt-fix-operations)
 
 ---
 

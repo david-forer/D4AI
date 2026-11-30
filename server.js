@@ -49,6 +49,10 @@ const redirects = {
   // Customer support merge on 2026-10-14
   '/blog/ai-for-customer-support-operations':       '/blog/ai-agents-for-customer-support',
   '/blog/customer-support-using-ai':                '/blog/ai-agents-for-customer-support',
+  // AI readiness audit merge on 2026-10 (was only a meta refresh from astro.config)
+  '/blog/ai-readiness-audit-founder-led-teams':     '/blog/ai-audit-for-small-teams',
+  // Hiring merge on 2026-11-30
+  '/blog/scaling-a-business-with-ai-instead-of-hiring': '/blog/hiring-more-people-doesnt-fix-operations',
   // Old "about" URLs
   '/about-me':                                      '/about',
 

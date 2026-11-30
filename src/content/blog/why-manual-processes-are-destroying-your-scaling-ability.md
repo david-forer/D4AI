@@ -81,7 +81,7 @@ This creates a ceiling. It is also why processes break at scale: a step one pers
 
 The businesses that break through that ceiling are the ones that have replaced the manual-linear work with systems that scale nonlinearly. More clients do not mean more onboarding calls. More projects do not mean more status updates. More revenue does not mean more administrative overhead. The infrastructure handles the growth without requiring proportional labor.
 
-This is what [Scaling a Business with AI Instead of Hiring](/blog/scaling-a-business-with-ai-instead-of-hiring) actually means in practice. It means you stop hiring to solve problems that architecture should solve.
+This is what [Scaling a Business with AI Instead of Hiring](/blog/hiring-more-people-doesnt-fix-operations) actually means in practice. It means you stop hiring to solve problems that architecture should solve.
 
 ---
 

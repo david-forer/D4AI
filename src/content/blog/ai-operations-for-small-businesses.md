@@ -187,7 +187,7 @@ Execution capacity problems need better systems. If the execution layer is manua
 
 The practical test: list the tasks driving the need to hire. Split the execution work from the judgment work. Build AI systems for the execution work. Reassess capacity after sixty days. Hire if the judgment-heavy work still exceeds what the team can handle.
 
-Run that sequence and you end up with clearer roles and lower running costs. The [full decision framework for scaling with AI before hiring](/blog/scaling-a-business-with-ai-instead-of-hiring) walks through this analysis for your specific bottlenecks.
+Run that sequence and you end up with clearer roles and lower running costs. The [full decision framework for scaling with AI before hiring](/blog/hiring-more-people-doesnt-fix-operations) walks through this analysis for your specific bottlenecks.
 
 ## Where to start
 
