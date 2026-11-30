@@ -42,7 +42,7 @@ Keep the sheet when:
 - The main use is thinking and analysis, such as modeling a quarter.
 - You cannot yet describe the process in plain steps.
 
-The last point deserves weight. Automating a process that nobody has written down bakes in whatever confusion exists now. The [process mapping guide](/blog/map-business-processes-for-automation) covers how to write the steps first.
+The last point deserves weight. Automating a process that nobody has written down bakes in whatever confusion exists now. The [process mapping guide](/blog/ai-process-mapping-projects) covers how to write the steps first.
 
 ## What to Move First
 
@@ -67,7 +67,7 @@ This path takes most small firms from a manual sheet to a working automation in 
 3. **Automate one input.** Connect the form, email or file that feeds the sheet. Run it next to the manual method for 2 weeks and compare.
 4. **Add one output.** A reminder, a summary email or a status alert. Once that is stable, decide whether the sheet still needs to be the system of record.
 
-At each stage, leave the manual method available for a short period. The first automation is also a test of whether your process was clear, which is the point of choosing a [first business automation](/blog/your-first-business-automation) with care.
+At each stage, leave the manual method available for a short period. The first automation is also a test of whether your process was clear, which is the point of choosing a [first business automation](/blog/what-to-automate-first-in-a-small-business) with care.
 
 ## Spreadsheet or Database: When the Data Outgrows the Sheet
 

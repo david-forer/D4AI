@@ -75,7 +75,7 @@ A firm adopts a tool. Over a year the workflow gets shaped around it. The prompt
 
 Then the vendor is acquired, and the firm discovers it cannot describe its own process well enough to rebuild it elsewhere.
 
-The fix costs an afternoon a quarter. Keep a plain document outside the tool describing what the workflow does, the rules it applies, and why the exceptions exist. Not a technical export. A description a competent person could work from. That document is also the start of your AI operating model: which tools carry which work, who owns each one, and how the work runs without them. That single habit converts a migration from a rebuild into a configuration job, and it is the same discipline behind [mapping business processes for automation](/blog/map-business-processes-for-automation).
+The fix costs an afternoon a quarter. Keep a plain document outside the tool describing what the workflow does, the rules it applies, and why the exceptions exist. Not a technical export. A description a competent person could work from. That document is also the start of your AI operating model: which tools carry which work, who owns each one, and how the work runs without them. That single habit converts a migration from a rebuild into a configuration job, and it is the same discipline behind [mapping business processes for automation](/blog/ai-process-mapping-projects).
 
 ---
 

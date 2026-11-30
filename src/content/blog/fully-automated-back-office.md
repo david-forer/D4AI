@@ -3,7 +3,7 @@ title: "What a Fully Automated Back Office Actually Looks Like"
 seoTitle: "Automated Back Office | What It Looks Like | David J Forer"
 description: "How a small business automates finance, HR and IT operations to remove routine work, while keeping human judgment on the decisions that need it."
 pubDate: 2025-12-09T00:00:00Z
-tags: ["automation"]
+tags: ["business-functions"]
 heroImage: "/images/blog/automated-back-office.webp"
 articleType: "cluster"
 ---
@@ -129,6 +129,6 @@ The goal is better work for the people you have, with no one replaced by a machi
 
 ---
 
-*Related reading: [Automation Architecture for Small Teams](/blog/automation-architecture-for-small-teams) · [Automation as Business Philosophy](/blog/automation-as-philosophy)*
+*Related reading: [Automation Architecture for Small Teams](/blog/automation-architecture-for-small-teams) · [Automation Is a Strategic Decision](/blog/automation-strategic-decision)*
 
 If you want hands-on help building these systems, start with the [80/20 process audit](/fix-the-chaos).

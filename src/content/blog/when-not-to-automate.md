@@ -1,6 +1,6 @@
 ---
 title: "When Not to Automate: The Processes That Should Stay Human"
-description: "Not every business process should be automated. Knowing what to automate and what not to automate matters as much as picking the right tools. Here is the diagnostic that separates good automation decisions from expensive ones."
+description: "Not every process should be automated. A diagnostic for what to automate and what to keep human, before an automation decision gets expensive."
 pubDate: 2026-03-07T00:00:00+01:00
 updatedDate: 2026-11-18T00:00:00Z
 tags: ["automation"]

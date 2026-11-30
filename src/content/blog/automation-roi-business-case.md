@@ -1,6 +1,6 @@
 ---
 title: "How to Calculate Automation ROI and Build the Business Case"
-description: "Most automation decisions are made on gut feel. Here is a practical framework for calculating the real cost of manual work, estimating the value of automating it, and prioritizing which processes to build first."
+description: "Most automation decisions are made on gut feel. How to price manual work, estimate what automating it is worth and decide which process to build first."
 pubDate: 2026-03-07T00:00:00+01:00
 tags: ["automation"]
 heroImage: "/images/blog/automation-roi-business-case.webp"

@@ -162,4 +162,4 @@ Do the audit. The automation will be better for it.
 
 ---
 
-*Related reading: [Automation Architecture for Small Teams](/blog/automation-architecture-for-small-teams) · [Automation as Business Philosophy](/blog/automation-as-philosophy)*
+*Related reading: [Automation Architecture for Small Teams](/blog/automation-architecture-for-small-teams) · [Automation Is a Strategic Decision](/blog/automation-strategic-decision)*

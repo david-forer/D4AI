@@ -1,9 +1,9 @@
 ---
 title: "Automation Architecture for Small Teams: Why Building Without a Blueprint Costs More Than It Saves"
 seoTitle: "Automation Architecture | Foundation First | David J Forer"
-description: "Small firms that automate without an architecture end up with more tools and the same problems. Learn how to build automation architecture the right way for teams of 5 to 25 people."
+description: "Small firms that automate without an architecture end up with more tools and the same problems. How to design it first for a team of 5 to 20."
 pubDate: 2026-02-14T00:00:00Z
-updatedDate: 2026-09-23T00:00:00Z
+updatedDate: 2026-11-30T00:00:00Z
 tags: ["automation"]
 heroImage: "/images/blog/automation-foundation-first.webp"
 articleType: "pillar"
@@ -28,11 +28,11 @@ This is automation theater. It has the appearance of a systematized operation wi
 
 Most small service firms have an architecture problem. Architecture determines whether your investment in automation compounds over time or slowly accumulates into technical debt that someone eventually has to untangle.
 
-This guide covers how to build durable automation for teams between 5 and 25 people.
+This guide covers how to build durable automation for teams between 5 and 20 people.
 
 ---
 
-## The Automation Problem in 5 to 25 Person Firms
+## The Automation Problem in 5 to 20 Person Firms
 
 To understand why automation fails in small service firms, it helps to understand the specific conditions that make these firms structurally different from larger organizations.
 
@@ -108,13 +108,13 @@ There are four workflow categories that matter most in a service firm and that t
 
 **Internal operations** covers everything else: HR touchpoints, vendor management, team communication, and administrative tasks that recur predictably but get handled ad hoc.
 
-Map these [workflows in their current state](/blog/map-business-processes-for-automation) before designing any automation. The map reveals the actual sequence of events, the decision points, the handoffs, and the places where things regularly break down.
+Map these [workflows in their current state](/blog/ai-process-mapping-projects) before designing any automation. The map reveals the actual sequence of events, the decision points, the handoffs, and the places where things regularly break down.
 
 ### Identify High-Return Automation Zones
 
 Some automation pays back far more than the rest. In a small firm with limited bandwidth for implementation and maintenance, sequencing matters a great deal. [Identifying the high-leverage opportunities](/blog/framework-high-leverage-automation) is its own piece of work, and doing it badly is how firms end up automating the loudest process rather than the costliest one.
 
-**Intake automation** is almost always the [highest-return starting point](/blog/your-first-business-automation). When a new lead comes in, a new client signs, or a new project kicks off, a predictable sequence of tasks needs to happen. This sequence is usually documented nowhere and executed inconsistently. Automating intake creates immediate, visible value.
+**Intake automation** is almost always the [highest-return starting point](/blog/what-to-automate-first-in-a-small-business). When a new lead comes in, a new client signs, or a new project kicks off, a predictable sequence of tasks needs to happen. This sequence is usually documented nowhere and executed inconsistently. Automating intake creates immediate, visible value.
 
 **Data sync between primary systems** eliminates the manual handoffs that consume the most cumulative time. A common example for small teams is the CRM to project management connection. A won deal in the CRM triggers project creation in the PM tool, which populates with the relevant client data. No manual copying.
 
@@ -140,7 +140,7 @@ n8n is the most technically capable of the three and the right choice for firms 
 | Make | Firms that want more flexibility and better visual workflow design at a lower cost at scale | Steeper learning curve |
 | n8n | Firms that want full control, self-hosting, and complex logic or API work | Needs more technical fluency to use well |
 
-The tool selection conversation should always start with a question about API literacy. If your team can read API documentation and write basic JSON, you have options. If not, start with Zapier and plan to migrate as your needs become more complex.
+The tool selection conversation should always start with a question about API literacy. If your team can read API documentation and write basic JSON, you have options. If not, start with Zapier and plan to migrate as your needs become more complex. For a wider primer on how AI automation works and which platforms fit which size of business, see [AI automations: the complete guide](/blog/ai-automations-the-complete-guide).
 
 One consideration that most firms do not weight heavily enough at the start is vendor lock-in. Building your entire automation layer inside a proprietary tool creates dependency that becomes painful when pricing changes or the tool gets acquired. You can still use these tools. Document your workflows thoroughly enough that migration is feasible if it becomes necessary.
 

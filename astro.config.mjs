@@ -58,6 +58,9 @@ export default defineConfig({
     '/blog/what-to-expect-from-an-ai-readiness-audit': '/blog/ai-readiness-audit-guide',
     '/blog/common-ai-readiness-gaps-small-businesses': '/blog/ai-readiness-framework-for-service-businesses',
     '/blog/operational-excellence-with-ai': '/blog/ai-operations-for-small-businesses',
+    '/blog/map-business-processes-for-automation': '/blog/ai-process-mapping-projects',
+    '/blog/your-first-business-automation': '/blog/what-to-automate-first-in-a-small-business',
+    '/blog/automation-as-philosophy': '/blog/automation-strategic-decision',
   },
 
   vite: { plugins: [stripTrailingSlashInDev] },

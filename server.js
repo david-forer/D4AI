@@ -63,6 +63,10 @@ const redirects = {
   '/blog/what-to-expect-from-an-ai-readiness-audit': '/blog/ai-readiness-audit-guide',
   '/blog/common-ai-readiness-gaps-small-businesses': '/blog/ai-readiness-framework-for-service-businesses',
   '/blog/operational-excellence-with-ai':             '/blog/ai-operations-for-small-businesses',
+  // Automation hub merges on 2026-11-30
+  '/blog/map-business-processes-for-automation': '/blog/ai-process-mapping-projects',
+  '/blog/your-first-business-automation':        '/blog/what-to-automate-first-in-a-small-business',
+  '/blog/automation-as-philosophy':              '/blog/automation-strategic-decision',
   // Old "about" URLs
   '/about-me':                                      '/about',
 

@@ -1,6 +1,6 @@
 ---
 title: "How to Identify High-Leverage Automation Opportunities"
-description: "A practical framework for prioritizing automation by evaluating impact and feasibility, helping businesses focus on high-return opportunities instead of low-value quick wins."
+description: "A framework for prioritizing automation by impact and feasibility, so you build high-return automations first instead of easy low-value ones."
 pubDate: 2025-12-09T00:00:00Z
 tags: ["automation"]
 heroImage: "/images/blog/framework-high-leverage-automation.webp"

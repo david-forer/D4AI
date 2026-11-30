@@ -67,7 +67,7 @@ Run the same sequence on every invoice, with the dates set in QuickBooks or Xero
 
 Keep each email under 100 words. Emails 1 and 2 need no human, and emails 3 and 4 need a person to read replies. A client who replies "we are disputing line 3" should have their reminders paused that day, which native tools will not do on their own.
 
-For a firm sending 40 invoices a month, this takes a bookkeeper about 1 hour a week once it is set up. [Your first business automation](/blog/your-first-business-automation) covers how to set up a simple trigger like this if the reminder schedule needs to connect to another tool.
+For a firm sending 40 invoices a month, this takes a bookkeeper about 1 hour a week once it is set up. [What to automate first](/blog/what-to-automate-first-in-a-small-business) covers how to set up a simple trigger like this if the reminder schedule needs to connect to another tool.
 
 ## Where AI helps in collections and where a person stays in charge
 
