@@ -56,7 +56,7 @@ Automation eliminates the work of gathering the data. Judgment about what the da
 
 **Type 3: Communication triggers**: Sending messages that follow predictable conditions. Following up with a prospect after seven days of silence. Sending a client a status update when a milestone is reached. Notifying a team member when a task is ready for their review.
 
-These are perfect automation candidates because the condition is defined and the response is consistent. The [AI Workflow Automation for Small Businesses](/blog/ai-workflow-automation-for-small-businesses) article covers how to map and automate this category of work in detail.
+These are perfect automation candidates because the condition is defined and the response is consistent. The [AI Workflow Automation for Small Businesses](/blog/how-to-automate-your-business-operations-with-ai) article covers how to map and automate this category of work in detail.
 
 **Type 4: Process initialization**: Starting a set of tasks when something happens. Kicking off an onboarding checklist when a contract is signed. Creating a project in your task management tool when a new client is added to the CRM. Opening an invoice draft when a project is marked complete.
 

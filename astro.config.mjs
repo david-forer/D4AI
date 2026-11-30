@@ -53,6 +53,8 @@ export default defineConfig({
     '/blog/ai-readiness-audit-founder-led-teams': '/blog/ai-audit-for-small-teams',
     '/blog/scaling-a-business-with-ai-instead-of-hiring': '/blog/hiring-more-people-doesnt-fix-operations',
     '/blog/founder-burnout-and-the-operations-problem': '/blog/founder-ops-trap',
+    '/blog/how-ai-helps-founders-replace-manual-operations': '/blog/ai-systems-that-run-your-business',
+    '/blog/ai-workflow-automation-for-small-businesses': '/blog/how-to-automate-your-business-operations-with-ai',
   },
 
   vite: { plugins: [stripTrailingSlashInDev] },

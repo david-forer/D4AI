@@ -55,6 +55,10 @@ const redirects = {
   '/blog/scaling-a-business-with-ai-instead-of-hiring': '/blog/hiring-more-people-doesnt-fix-operations',
   // Founder burnout merge on 2026-11-30
   '/blog/founder-burnout-and-the-operations-problem': '/blog/founder-ops-trap',
+  // Manual operations merge on 2026-11-30
+  '/blog/how-ai-helps-founders-replace-manual-operations': '/blog/ai-systems-that-run-your-business',
+  // Workflow automation merge on 2026-11-30
+  '/blog/ai-workflow-automation-for-small-businesses': '/blog/how-to-automate-your-business-operations-with-ai',
   // Old "about" URLs
   '/about-me':                                      '/about',
 
