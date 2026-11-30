@@ -36,7 +36,7 @@ The term "AI operations" gets used in two very different contexts.
 
 In enterprise IT, AIOps means using AI to manage IT infrastructure: monitoring systems, spotting anomalies in network performance, automating incident response. That is a different subject.
 
-For founders running businesses between $1M and $10M in revenue, AI operations means designing the operational systems that run your business, then building AI into those systems where it saves real time.
+For founders running businesses between $1M and $5M in revenue, AI operations means designing the operational systems that run your business, then building AI into those systems where it saves real time.
 
 Traditional operations management asks one question: how do we get people to execute processes reliably?
 

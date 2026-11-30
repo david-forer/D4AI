@@ -1,7 +1,7 @@
 ---
 title: "Best AI Tools for Business Operations: What Small Teams Use at Each Layer"
-seoTitle: "Best AI Tools for Business Operations | Small Business Starter Stack | David J Forer"
-description: "The best AI tools for business operations, sorted by the layer each one fixes. AI business software for a 5 to 20 person company, with a starter stack and a comparison table."
+seoTitle: "Best AI Tools for Business: A Small Team Starter Stack | David J Forer"
+description: "The best AI tools for business, sorted by the operations layer each one fixes. A starter stack for 5 to 20 person teams, with a comparison table."
 pubDate: 2026-03-04T00:00:00Z
 updatedDate: 2026-11-10T00:00:00Z
 tags: ["ai-operations"]
