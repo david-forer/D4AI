@@ -198,4 +198,4 @@ If you ran the checklist and landed in the middle, the fastest way to close the 
 
 *Part of the [Working with an AI Consultant](/blog/working-with-an-ai-consultant) series.*
 
-*Related reading: [What Does an AI Consultant Actually Do?](/blog/what-does-an-ai-consultant-do) | [How to Choose an AI Consultant](/blog/how-to-choose-an-ai-consultant) | [Questions to Ask Before Hiring an AI Consultant](/blog/questions-to-ask-before-hiring-an-ai-consultant) | [AI Implementation Partner vs Consultant](/blog/ai-implementation-partner-vs-consultant)*
+*Related reading: [What Does an AI Consultant Actually Do?](/blog/what-does-an-ai-consultant-do) | [How to Choose an AI Consultant](/blog/how-to-choose-an-ai-consultant) | [AI Implementation Partner vs Consultant](/blog/ai-implementation-partner-vs-consultant)*

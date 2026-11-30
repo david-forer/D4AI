@@ -83,7 +83,7 @@ These 5 come up constantly in first conversations and point the other way.
 
 **They will not quote a fixed price before discovery.** A firm number produced before anyone has seen your processes is either a guess or a standard package. Declining to give one is correct behavior.
 
-**They work alone.** Team size has no relationship to outcome at this scale. A solo consultant with 20 relevant engagements will usually deliver more than an agency that assigns you a junior. The [consultant against agency question](/blog/diy-ai-vs-hiring-a-consultant) turns on what your business already has documented, not on headcount.
+**They work alone.** Team size has no relationship to outcome at this scale. A solo consultant with 20 relevant engagements will usually deliver more than an agency that assigns you a junior. The [consultant against agency question](/blog/ai-consultant-vs-agency) turns on what your business already has documented, not on headcount.
 
 **They ask for a lot of access early.** Requests for your process documentation, your tool inventory, your last 3 months of tickets, and read access to your systems are what real discovery requires. A consultant who asks for nothing is going to produce findings from a template.
 
@@ -106,7 +106,7 @@ Read it looking for 6 things:
 5. The named person doing the work.
 6. What is out of scope, stated explicitly.
 
-A proposal missing 4 or more of these is a tier 1 flag on its own, whatever the sales call sounded like. The [questions to ask before hiring an AI consultant](/blog/questions-to-ask-before-hiring-an-ai-consultant) covers what to raise if the document leaves gaps.
+A proposal missing 4 or more of these is a tier 1 flag on its own, whatever the sales call sounded like. The [questions to ask before hiring an AI consultant](/blog/how-to-choose-an-ai-consultant) covers what to raise if the document leaves gaps.
 
 ---
 

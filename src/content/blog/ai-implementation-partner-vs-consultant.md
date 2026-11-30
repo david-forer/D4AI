@@ -69,7 +69,7 @@ Having one person do both removes the handoff, so nothing gets lost between the 
 - What happens if you build something that doesn't match how my team really works?
 - Can you show me a past project of my size?
 
-The [questions to ask before hiring an AI consultant](/blog/questions-to-ask-before-hiring-an-ai-consultant) go further, and the [red flags when hiring an AI consultant](/blog/red-flags-when-hiring-an-ai-consultant) list what to watch for. For choosing between providers, see [how to choose an AI consultant](/blog/how-to-choose-an-ai-consultant).
+The [questions to ask before hiring an AI consultant](/blog/how-to-choose-an-ai-consultant) go further, and the [red flags when hiring an AI consultant](/blog/red-flags-when-hiring-an-ai-consultant) list what to watch for. For choosing between providers, see [how to choose an AI consultant](/blog/how-to-choose-an-ai-consultant).
 
 If you are unsure where you stand, the [80/20 process audit](/ai-readiness-and-ai-audits#pricing) takes 2 to 3 hours with you and gives either kind of provider something to build from.
 

@@ -1,15 +1,15 @@
 ---
 title: "Working with an AI Consultant: The Complete Guide for Small Business Founders"
-seoTitle: "Working With an AI Consultant | What to Expect | David J Forer"
-description: "What an AI consulting engagement actually involves, what it costs, what results are realistic, and how to know whether now is the right time for your business."
+seoTitle: "AI Consultant for Small Business | What Working With One Involves | David J Forer"
+description: "What working with an AI consultant involves for a small business: the work, the cost, realistic results and how to tell whether the timing is right."
 pubDate: 2026-03-21T00:00:00Z
-updatedDate: 2026-09-23T00:00:00Z
+updatedDate: 2026-11-30T00:00:00Z
 tags: ["hiring-an-ai-consultant"]
 heroImage: "/images/blog/working-with-an-ai-consultant.webp"
 articleType: "pillar"
 ---
 
-Working with an AI consultant is a real spend for a small business, so it pays to know what you are buying. This guide covers the work, the cost, and the timing.
+Hiring an AI consultant for a small business is a real spend, so it pays to know what you are buying. This guide covers the work, the cost, and the timing.
 
 ## Key takeaways
 
@@ -36,7 +36,7 @@ This guide covers the full picture: what the engagement looks like, what it cost
 
 The job title is broad enough to mean almost anything, so it helps to be specific. For small businesses, an AI consultant does 5 things.
 
-**Discovery and operational mapping.** The first phase of any engagement is mapping how the business works at the workflow level, which is often different from how the founder thinks it works. Which processes are manual and high-volume? Where does information change hands between people or systems? Where does work get stuck, duplicated, or dropped? This mapping takes 2 to 4 weeks and produces a clear picture of where AI can make a real operational difference.
+**Discovery and operational mapping.** The first phase of any engagement is mapping how the business works at the workflow level, which is often different from how the founder thinks it works. Which processes are manual and high-volume? Where does information change hands between people or systems? Where does work get stuck, duplicated, or dropped? This mapping usually takes 1 to 2 weeks and produces a clear picture of where AI can make a real operational difference.
 
 **Workflow design.** Once the high-value opportunities are identified, the consultant designs how AI fits into those specific workflows. This means defining inputs, outputs, decision points, exception handling, and the human steps that should remain human. The design work is where most of the value in an engagement lives. Implementation without solid design produces systems that technically run and practically underdeliver.
 
@@ -54,13 +54,13 @@ For more on how the role differs from general tech consulting, [what an AI consu
 
 Engagements vary considerably in scope and duration, but they follow a consistent structural pattern.
 
-### Phase 1: Discovery and Audit (Weeks 1-4)
+### Phase 1: Discovery and Audit (Weeks 1-2)
 
 The consultant spends the first phase learning the business. This involves conversations with the founder and core team members, reviewing existing tools and workflows, mapping how work moves through the organization, and identifying the highest-value opportunities for AI implementation.
 
 The output is a prioritized roadmap. Specific workflows ranked by value, implementation complexity, and readiness. This roadmap becomes the guide for everything that follows. A founder who gets a vague strategy document at the end of the discovery phase should ask where the specific, actionable plan is.
 
-### Phase 2: Design and Build (Weeks 4-10)
+### Phase 2: Design and Build (Weeks 3-10)
 
 The design phase translates the roadmap into specific implementation plans. For each priority workflow, the consultant documents the full architecture: what triggers it, what data it needs, what it produces, where exceptions go, and who reviews what before it acts on anything client-facing or financially significant.
 
@@ -86,7 +86,7 @@ Most of what determines whether an AI consulting engagement succeeds sits on the
 
 **A realistic budget matched to scope.** A focused engagement addressing 1 or 2 workflows has a different cost profile than a comprehensive operational build-out. Knowing what you are trying to accomplish allows for scoping that fits your resources.
 
-If you are not sure whether your business is at the right stage, [are you ready to hire an AI consultant](/blog/are-you-ready-to-hire-an-ai-consultant) walks through the assessment before you commit to anything. If you are leaning toward handling implementation internally first, [DIY AI vs. hiring a consultant](/blog/diy-ai-vs-hiring-a-consultant) is worth reading before you decide. If you have already decided to move forward, the same guide ends with a readiness checklist for the weeks before a project begins.
+If you are not sure whether your business is at the right stage, [are you ready to hire an AI consultant](/blog/are-you-ready-to-hire-an-ai-consultant) walks through the assessment before you commit to anything. If you are leaning toward handling implementation internally first, [DIY AI vs. hiring a consultant](/blog/diy-ai-vs-hiring-a-consultant) is worth reading before you decide. If you have already decided to move forward, the readiness guide above ends with a checklist for the weeks before a project begins.
 
 ---
 
@@ -154,7 +154,7 @@ Look for demonstrated experience with businesses at your scale and operational c
 
 Ask directly what you will own at the end of the engagement and who will maintain it. The answer should involve your internal team owning the systems, documented well enough to operate without the consultant. If the answer implies ongoing reliance, the incentives are misaligned. That is one of the 6 disqualifying [red flags when hiring an AI consultant](/blog/red-flags-when-hiring-an-ai-consultant).
 
-A detailed look at evaluation criteria is in [this guide to choosing an AI consultant](/blog/how-to-choose-an-ai-consultant), and the specific questions to ask before committing are in [this article on what to ask before hiring](/blog/questions-to-ask-before-hiring-an-ai-consultant).
+A detailed look at evaluation criteria, with the specific questions to ask before committing, is in [this guide to choosing an AI consultant](/blog/how-to-choose-an-ai-consultant).
 
 ## Frequently asked questions
 

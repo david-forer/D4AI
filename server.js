@@ -67,6 +67,8 @@ const redirects = {
   '/blog/map-business-processes-for-automation': '/blog/ai-process-mapping-projects',
   '/blog/your-first-business-automation':        '/blog/what-to-automate-first-in-a-small-business',
   '/blog/automation-as-philosophy':              '/blog/automation-strategic-decision',
+  // Consultant hub merge on 2026-11-30
+  '/blog/questions-to-ask-before-hiring-an-ai-consultant': '/blog/how-to-choose-an-ai-consultant',
   // Old "about" URLs
   '/about-me':                                      '/about',
 

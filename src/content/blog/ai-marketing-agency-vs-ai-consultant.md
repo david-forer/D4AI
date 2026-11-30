@@ -1,8 +1,9 @@
 ---
 title: "AI Marketing Agency vs AI Consultant: Where Your Constraint Is"
-seoTitle: "AI Marketing Agency vs AI Consultant | Which Fixes Your Real Constraint | David J Forer"
+seoTitle: "AI Marketing Agency vs AI Marketing Consultant vs AI Consultant | David J Forer"
 description: "An AI marketing agency adds leads and content. An AI consultant fixes what happens after a lead arrives. Find your constraint and see which to hire first."
 pubDate: 2026-11-10T00:00:00Z
+updatedDate: 2026-11-30T00:00:00Z
 faqSchema: true
 tags: ["hiring-an-ai-consultant"]
 heroImage: "/images/blog/ai-marketing-agency-vs-ai-consultant.webp"
@@ -24,6 +25,10 @@ That is useful if you have a working business and a lead problem. A 12-person HV
 A consultant's output is a better-run operation. For a small business that means mapping how a lead becomes a job and an invoice, finding where it stalls and fixing those steps with systems that include AI. The work covers intake, follow-up, scheduling, proposals, reporting and handoffs between people.
 
 The audit method is described on the [AI readiness audit page](/ai-readiness-and-ai-audits), and the day-to-day work is in [what an AI consultant does](/blog/what-does-an-ai-consultant-do).
+
+## Where an AI Marketing Consultant Fits
+
+An AI marketing consultant sits between the two. They advise on marketing strategy and set up AI-assisted content, ad and reporting workflows, then hand the running of it to you or an agency. They usually do not run campaigns or fix what happens to a lead after it arrives. If your constraint is the marketing plan itself, one can help. If leads already arrive and then stall, the same question below applies.
 
 ## Find Your Constraint First
 

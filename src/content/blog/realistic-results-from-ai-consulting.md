@@ -1,8 +1,8 @@
 ---
 title: "Realistic Results From AI Consulting and How to Keep Them After the Consultant Leaves"
-description: "What results to expect from AI consulting in year one, how long they take to show, how to measure ROI and how to keep them working after the consultant leaves."
+description: "What to expect from AI consulting in year one, how long results take, how to measure ROI and how to keep them working after the consultant leaves."
 pubDate: 2026-03-21T00:00:00Z
-updatedDate: 2026-09-27T00:00:00Z
+updatedDate: 2026-11-30T00:00:00Z
 tags: ["hiring-an-ai-consultant"]
 heroImage: "/images/blog/realistic-results-from-ai-consulting.webp"
 articleType: "cluster"
@@ -219,7 +219,7 @@ In this context, an AI consultant finds the processes worth improving, builds or
 
 ### What Is the Going Rate for an AI Consultant?
 
-It depends on the shape of the work. With my own clients, an AI readiness audit runs $750 to $5k, a focused project runs $3k to $25k and an ongoing retainer runs $2k to $8k. Compare any quote against the result you can measure afterward. [AI consulting cost for small business](/blog/ai-consulting-cost-for-small-business) breaks the numbers down further.
+It depends on the shape of the work. Across the market, an audit runs $750 to $5,000, a focused project $3,000 to $25,000 and a retainer $2,000 to $8,000 a month. My own audits are $750, $1,500 or $4,000, and installs are $7,500, $11,000 or $15,000. Compare any quote against the result you can measure afterward. [AI consulting cost for small business](/blog/ai-consulting-cost-for-small-business) breaks the numbers down further.
 
 ### When Should I Bring an AI Consultant Back?
 

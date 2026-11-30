@@ -188,4 +188,4 @@ It is when you have a repeatable process eating staff time, enough revenue to ab
 
 *Part of the [Working with an AI Consultant](/blog/working-with-an-ai-consultant) series.*
 
-*Related reading: [Realistic Results from AI Consulting](/blog/realistic-results-from-ai-consulting) | [DIY AI vs. Hiring a Consultant](/blog/diy-ai-vs-hiring-a-consultant) | [Questions to Ask Before Hiring an AI Consultant](/blog/questions-to-ask-before-hiring-an-ai-consultant) | [AI Implementation Partner vs Consultant](/blog/ai-implementation-partner-vs-consultant) | [AI Marketing Agency vs AI Consultant](/blog/ai-marketing-agency-vs-ai-consultant)*
+*Related reading: [Realistic Results from AI Consulting](/blog/realistic-results-from-ai-consulting) | [DIY AI vs. Hiring a Consultant](/blog/diy-ai-vs-hiring-a-consultant) | [How to Choose an AI Consultant](/blog/how-to-choose-an-ai-consultant) | [AI Implementation Partner vs Consultant](/blog/ai-implementation-partner-vs-consultant) | [AI Marketing Agency vs AI Consultant](/blog/ai-marketing-agency-vs-ai-consultant)*
