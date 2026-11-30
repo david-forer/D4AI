@@ -3,7 +3,7 @@ title: "What Is an AI Readiness Audit? What It Checks and What It Finds"
 seoTitle: "What Is an AI Readiness Audit? What It Checks, With 3 Real Audits | David J Forer"
 description: "What an AI readiness audit checks in a business of 5 to 20 people, the six questions it starts with, and what it found in three real audits."
 pubDate: 2025-12-09T00:00:00Z
-updatedDate: 2026-11-23T00:00:00Z
+updatedDate: 2026-11-30T00:00:00Z
 faqSchema: true
 tags: ["ai-readiness"]
 heroImage: "/images/blog/backwards-ai-audit.webp"
@@ -91,13 +91,25 @@ The value is easy to price once you have the hours. A financial services firm th
 
 Every audit marks where a person reviews the output. Anything that reaches a customer, moves money or makes a decision has a named reviewer before it goes out.
 
+## What Happens During the Audit
+
+The audit runs in 5 phases.
+
+It starts with preparation and context: your business goals before any talk of technology. What are you trying to grow, fix or protect? Where is time being lost? What have you already tried?
+
+Interviews and discovery come next. Structured interviews, a review of whatever documentation exists and a look at your systems as they run map the actual flow of work, not the idealized version.
+
+The readiness analysis scores each gap by how much it matters for your goals and how fixable it is with your current resources. Not every gap carries equal weight.
+
+Findings and synthesis give you a clear summary of where you stand, which gaps are critical and which are noise. Delivery and next-step planning close it out with a sequenced roadmap you can act on whether or not you hire anyone afterward. Many founders run the foundation work internally.
+
 ## How Long It Takes and What It Costs
 
 A standard audit runs about a week and ends with a written report and a review call. Prices are fixed and agreed in writing before anything starts, with no retainer and no hourly billing. The three tiers, what each one includes and the booking link are on the [AI readiness audit](/ai-readiness-and-ai-audits#pricing) page.
 
 ## How to Prepare
 
-You do not need to clean up your systems first. A list of the software you use and a walk through one recent job, from the signed agreement to the delivered result, covers most of it. The steps are in [how to prepare for an AI readiness audit](/blog/how-to-prepare-for-an-ai-readiness-audit), and [what to expect from an AI readiness audit](/blog/what-to-expect-from-an-ai-readiness-audit) shows what happens in each session.
+You do not need to clean up your systems first. A list of the software you use and a walk through one recent job, from the signed agreement to the delivered result, covers most of it. The steps are in [how to prepare for an AI readiness audit](/blog/how-to-prepare-for-an-ai-readiness-audit).
 
 ## Questions Founders Ask About an AI Readiness Audit
 
@@ -120,6 +132,18 @@ Four things. Processes written down well enough for someone else to follow them,
 ### Do I Need Clean Data Before an AI Readiness Audit?
 
 No. The audit finds out what state your data is in and what it would take to improve access. Bring a list of your software and one recent job from start to finish.
+
+### Will an AI Readiness Audit Disrupt My Team?
+
+Very little. It involves a few conversations with key people, usually an hour or less each. Nobody gets pulled into a multi-day workshop or away from client work.
+
+### Is the Audit a Pitch for More Services?
+
+No. It is a standalone engagement with a defined scope and deliverable. The roadmap will recommend implementation work, but there is no obligation to engage further, and some clients carry it out entirely on their own.
+
+### What If the Findings Are Hard to Hear?
+
+That is the point. An audit that confirms everything is fine is not useful. Most founders leave relieved to have a clear picture, even when the gaps are significant.
 
 ### Is an AI Readiness Audit Worth It for a Business With Under 20 People?
 

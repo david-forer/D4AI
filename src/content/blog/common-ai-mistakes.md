@@ -4,7 +4,7 @@ seoTitle: "Common AI Mistakes | 10 Your Team Makes | David J Forer"
 description: "The ten things people actually get wrong with AI at work, from pasting client data into a chatbot to shipping output nobody checked, and the fix for each."
 pubDate: 2025-12-17T00:00:00Z
 updatedDate: 2026-10-08T00:00:00Z
-tags: ["ai-readiness"]
+tags: ["ai-training"]
 heroImage: "/images/blog/common-ai-mistakes.webp"
 articleType: "cluster"
 ---

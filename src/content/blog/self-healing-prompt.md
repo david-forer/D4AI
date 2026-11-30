@@ -3,7 +3,7 @@ title: "The Self-Healing Prompt: Make Your AI Improve Its Own Output"
 seoTitle: "Self-Healing Prompt | Make AI Fix Itself | David J Forer"
 description: "A copy-paste module that makes GPT audit and improve its own content. Boost clarity, depth, and decision-readiness with one smart add-on."
 pubDate: 2025-06-09T00:00:00Z
-tags: ["ai-readiness"]
+tags: ["ai-training"]
 heroImage: "/images/blog/ai-self-evaluation.webp"
 ---
 
@@ -127,7 +127,7 @@ This logic plays beautifully with:
 - Build it into **n8n or Zapier workflows** (auto-trigger review step post-generation)  
 - Add it to **Custom GPTs** or tools like Manus or Smol Developer  
 
-Want help wiring this into a research system or lead-gen workflow? [Let’s talk](https://davidjforer.com)
+Want help wiring this into a research system or lead-gen workflow? [Let’s talk](/contact)
 
 ---
 
@@ -145,8 +145,7 @@ Because the future of prompt writing is _iteration_ as much as _generation_.
 
 ---
 
-**Need the full plug-and-play prompt?**  
-[Download it here as a free template ➜](#)
+**Need the full plug-and-play prompt?** It is the module above. Copy it as it is.
 
 
 ---

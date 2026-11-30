@@ -59,6 +59,10 @@ const redirects = {
   '/blog/how-ai-helps-founders-replace-manual-operations': '/blog/ai-systems-that-run-your-business',
   // Workflow automation merge on 2026-11-30
   '/blog/ai-workflow-automation-for-small-businesses': '/blog/how-to-automate-your-business-operations-with-ai',
+  // AI readiness hub merges on 2026-11-30
+  '/blog/what-to-expect-from-an-ai-readiness-audit': '/blog/ai-readiness-audit-guide',
+  '/blog/common-ai-readiness-gaps-small-businesses': '/blog/ai-readiness-framework-for-service-businesses',
+  '/blog/operational-excellence-with-ai':             '/blog/ai-operations-for-small-businesses',
   // Old "about" URLs
   '/about-me':                                      '/about',
 

@@ -55,6 +55,9 @@ export default defineConfig({
     '/blog/founder-burnout-and-the-operations-problem': '/blog/founder-ops-trap',
     '/blog/how-ai-helps-founders-replace-manual-operations': '/blog/ai-systems-that-run-your-business',
     '/blog/ai-workflow-automation-for-small-businesses': '/blog/how-to-automate-your-business-operations-with-ai',
+    '/blog/what-to-expect-from-an-ai-readiness-audit': '/blog/ai-readiness-audit-guide',
+    '/blog/common-ai-readiness-gaps-small-businesses': '/blog/ai-readiness-framework-for-service-businesses',
+    '/blog/operational-excellence-with-ai': '/blog/ai-operations-for-small-businesses',
   },
 
   vite: { plugins: [stripTrailingSlashInDev] },

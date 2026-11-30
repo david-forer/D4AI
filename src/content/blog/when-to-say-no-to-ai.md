@@ -57,7 +57,7 @@ A real no fails on volume, cost of being wrong, or judgment content. Those do no
 | What changes it | Writing the procedure down and running it consistently for 60 days | The business changing, such as volume doubling |
 | What to write next to it | A reassessment date | The condition that would reopen it |
 
-Sorting your candidate list into these 2 piles takes about an hour and is the most useful hour in the whole exercise. It also tends to reveal how much of the list is blocked by missing process documentation, which is the same finding behind [common AI readiness gaps](/blog/common-ai-readiness-gaps-small-businesses).
+Sorting your candidate list into these 2 piles takes about an hour and is the most useful hour in the whole exercise. It also tends to reveal how much of the list is blocked by missing process documentation, which is the same finding behind [common AI readiness gaps](/blog/ai-readiness-framework-for-service-businesses).
 
 ## What to do with the process once the answer is no
 

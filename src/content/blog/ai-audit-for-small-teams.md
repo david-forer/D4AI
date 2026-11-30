@@ -1,7 +1,7 @@
 ---
 title: "What an AI Readiness Audit Looks Like for a 10-Person Business"
 seoTitle: "Already Using AI? What a Readiness Audit Checks in a 10-Person Team | David J Forer"
-description: "Your team already uses AI every day. Here is what an AI readiness audit reviews in a 5 to 20 person business, the questions it asks, and the risks it finds before they spread."
+description: "Your team already uses AI daily. What an AI readiness audit reviews in a 5 to 20 person business, the questions it asks and the risks it finds."
 pubDate: 2026-01-03T00:00:00Z
 updatedDate: 2026-11-23T00:00:00Z
 tags: ["ai-readiness"]
@@ -168,7 +168,7 @@ AI changes how auditors work. It does not remove the need for someone to decide 
 An AI readiness audit reviews workflows, decisions, and risks where AI is used. It focuses on operations, not tools, and fits teams with 5 to 20 people.
 
 **How long does an AI readiness audit take?**  
-Most audits take one to two weeks, depending on team size and workflow complexity.
+From one day to two weeks, depending on the tier. The 80/20 Process Audit is delivered the same or next day, the Quick Assessment takes about a week and the Full AI Operations Audit takes two weeks.
 
 **Do I need new tools after an AI readiness audit?**  
 No. Most audits recommend better use of existing tools before adding new ones.
@@ -185,7 +185,7 @@ Unclear systems cause most AI failures in small teams.
 An AI readiness audit gives founders visibility before problems compound. It replaces guesswork with structure. It shows what to fix and what to leave alone.
 
 If you want to scale AI without creating hidden risk, the next step is simple.  
-**Book an AI readiness audit call** to map your workflows, surface risks, and decide what to do next with clarity.
+**[Book an AI readiness audit call](/ai-readiness-and-ai-audits#pricing)** to map your workflows, surface risks, and decide what to do next with clarity.
 
 
 ---
