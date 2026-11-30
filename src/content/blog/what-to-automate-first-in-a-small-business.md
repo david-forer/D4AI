@@ -48,11 +48,13 @@ The retype tally is a shared sheet where everyone records each time they copy in
 
 Each row has five columns:
 
-1. **From.** The tool or document the data came from.
-2. **To.** Where it was typed.
-3. **What.** The data itself, such as "new client contact details" or "approved hours".
-4. **Minutes.** A rough guess of the time it took.
-5. **Who.** The role doing it.
+| Column | What to write |
+|---|---|
+| From | The tool or document the data came from |
+| To | Where it was typed |
+| What | The data itself, such as "new client contact details" or "approved hours" |
+| Minutes | A rough guess of the time it took |
+| Who | The role doing it |
 
 Tell the team the sheet is for finding tool problems. People log honestly when they know the sheet will remove work from their week.
 
@@ -114,10 +116,10 @@ If your business keeps most of its records in spreadsheets, read [when to move f
 
 Some work looks like a good candidate and makes a poor first project. Leave these until the simpler steps are running:
 
-- **Anything that moves money with no review.** Payments, refunds and payroll changes need a person to approve them until you trust the system.
-- **Work that changes each time.** If the steps depend on the client or the day, write the process down first. An automation cannot follow a rule nobody has written.
-- **Client-facing messages written from scratch.** These belong at step 5, with review.
-- **A process two people do differently.** Agree on one way first, then automate it.
+- Payments, refunds and payroll changes need a person to approve them until you trust the system. Nothing that moves money should run without review at first.
+- Work that changes each time needs a written process first. If the steps depend on the client or the day, an automation has no rule to follow.
+- Client-facing messages written from scratch belong at step 5, with review.
+- A process two people do differently needs one agreed way before you automate it.
 
 The guide on [when not to automate](/blog/when-not-to-automate) covers the work that should stay with people for good. The list above is narrower. It is about timing, and most of these become fine candidates later.
 
@@ -127,11 +129,13 @@ A first retyping automation in a small firm usually uses tools already in place.
 
 Use this sequence:
 
-1. **Day 1.** Write the rule in one sentence. "When a web form is submitted, create a CRM contact with name, email, phone and service type."
-2. **Day 2.** Check whether either tool already offers this connection in its settings. Built-in options are cheaper to run and easier to maintain.
-3. **Day 3.** Build it and run it on 5 test records you create yourself.
-4. **Day 4 and 5.** Turn it on for live data. The person who used to do the retyping checks every record it creates for one week.
-5. **Week 2.** If the week of checks was clean, the person stops checking each record and does a weekly spot check of 5.
+| When | What to do |
+|---|---|
+| Day 1 | Write the rule in one sentence: "When a web form is submitted, create a CRM contact with name, email, phone and service type." |
+| Day 2 | Check whether either tool already offers this connection in its settings. Built-in options are cheaper to run and easier to maintain. |
+| Day 3 | Build it and run it on 5 test records you create yourself. |
+| Days 4 and 5 | Turn it on for live data. The person who used to do the retyping checks every record it creates for one week. |
+| Week 2 | If the week of checks was clean, that person stops checking each record and does a weekly spot check of 5. |
 
 Before day 3, name the most common exception, such as a form that arrives with a missing field, and decide what the automation does with it: send it to a person, raise a notification or apply a fallback rule. Building that in from the start keeps the exception from turning into daily manual work.
 
