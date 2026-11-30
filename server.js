@@ -53,6 +53,8 @@ const redirects = {
   '/blog/ai-readiness-audit-founder-led-teams':     '/blog/ai-audit-for-small-teams',
   // Hiring merge on 2026-11-30
   '/blog/scaling-a-business-with-ai-instead-of-hiring': '/blog/hiring-more-people-doesnt-fix-operations',
+  // Founder burnout merge on 2026-11-30
+  '/blog/founder-burnout-and-the-operations-problem': '/blog/founder-ops-trap',
   // Old "about" URLs
   '/about-me':                                      '/about',
 

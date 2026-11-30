@@ -52,6 +52,7 @@ export default defineConfig({
   redirects: {
     '/blog/ai-readiness-audit-founder-led-teams': '/blog/ai-audit-for-small-teams',
     '/blog/scaling-a-business-with-ai-instead-of-hiring': '/blog/hiring-more-people-doesnt-fix-operations',
+    '/blog/founder-burnout-and-the-operations-problem': '/blog/founder-ops-trap',
   },
 
   vite: { plugins: [stripTrailingSlashInDev] },
