@@ -124,7 +124,7 @@ An AI receptionist for a law firm can answer calls after hours, collect contact 
 - Who picks up when the bot can't answer? Name a person and a response time.
 - How does a new matter get from the bot into your practice management system? If someone retypes it, that's the step to fix first.
 
-My guide to [intake and workflow systems for growing firms](/blog/Intake-and-Workflow-Systems-for-Growing-Firms) covers how to map intake by hand, which is the groundwork any intake tool needs.
+My guide to [intake and workflow systems for growing firms](/blog/intake-and-workflow-systems-for-growing-firms) covers how to map intake by hand, which is the groundwork any intake tool needs.
 
 ## What an AI Readiness Audit Covers for a Law Firm
 

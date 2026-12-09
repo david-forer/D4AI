@@ -138,4 +138,4 @@ Do not start with tools. Start with bottlenecks. The tools will make more sense 
 
 ---
 
-*Related reading: [Intake and Workflow Systems for Growing Firms](/blog/intake-and-workflow-systems-for-growing-firms) | [Rebuild the Business. Not Just the Workflow](/blog/rebuild-the-business)*
+*Related reading: [Intake and Workflow Systems for Growing Firms](/blog/intake-and-workflow-systems-for-growing-firms) | [How Systems Thinking Saves Startups From Scaling Into Chaos](/blog/systems-thinking-startups)*

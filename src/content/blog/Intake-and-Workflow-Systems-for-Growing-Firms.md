@@ -159,7 +159,7 @@ The practical standard for SOP quality is that a new team member could follow it
 
 Governance is the operational layer that keeps the workflow system functioning as the firm changes.
 
-**Role clarity** defines who has authority over what within the workflow. Who can reprioritize a queued item? Who approves scope changes? Who has authority to decline a request that arrived through an unofficial channel? Without answers to these questions, the workflow system gets bypassed by whoever is most comfortable operating informally. [Systemic thinking](/blog/systemic-thinking-vs-growth-hacking) is what separates firms that fix the root cause from firms that keep patching symptoms.
+**Role clarity** defines who has authority over what within the workflow. Who can reprioritize a queued item? Who approves scope changes? Who has authority to decline a request that arrived through an unofficial channel? Without answers to these questions, the workflow system gets bypassed by whoever is most comfortable operating informally. [Systemic thinking](/blog/why-small-businesses-break-at-1m-revenue) is what separates firms that fix the root cause from firms that keep patching symptoms.
 
 **Escalation paths** are the defined routes for requests that fall outside normal parameters. An urgent request that arrives at capacity. A request that requires resources or budget beyond what the assignee can commit to. A scope dispute between a client and the delivery team. Each of these scenarios needs a defined escalation path that does not default to "get the founder." Defaulting to the founder for escalations is what keeps founder-led firms from ever reducing founder dependence.
 
