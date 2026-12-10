@@ -155,4 +155,4 @@ It replaces hiring to cover work that systems should handle. You still need good
 
 ---
 
-*Related reading: [Operational Bottlenecks That Kill Small Business Growth](/blog/operational-bottlenecks-that-kill-small-business-growth) · [AI Operations for Small Businesses: The Complete Guide](/blog/ai-operations-for-small-businesses)*
+*Related reading: [Why Small Businesses Break at $1M Revenue](/blog/why-small-businesses-break-at-1m-revenue) · [AI Operations for Small Businesses: The Complete Guide](/blog/ai-operations-for-small-businesses)*

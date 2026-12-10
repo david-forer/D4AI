@@ -71,6 +71,8 @@ const redirects = {
   '/blog/questions-to-ask-before-hiring-an-ai-consultant': '/blog/how-to-choose-an-ai-consultant',
   // $1M merge on 2026-12-09
   '/blog/systemic-thinking-vs-growth-hacking': '/blog/why-small-businesses-break-at-1m-revenue',
+  // $1M merge on 2026-12-10
+  '/blog/operational-bottlenecks-that-kill-small-business-growth': '/blog/why-small-businesses-break-at-1m-revenue',
   // Dropped on 2026-12-09
   '/blog/rebuild-the-business':                '/blog/systems-thinking-startups',
   // Old "about" URLs

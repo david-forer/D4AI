@@ -2,7 +2,7 @@
 title: "Why Small Businesses Break at $1M Revenue (And What's Actually Causing It)"
 description: "At $1M, the informal systems that built your business start failing under volume. Why growth hacking stops working, and the 4 fixes that carry you to $3M."
 pubDate: 2026-03-04T00:00:00Z
-updatedDate: 2026-12-09T00:00:00Z
+updatedDate: 2026-12-10T00:00:00Z
 tags: ["ai-operations"]
 heroImage: "/images/blog/why-small-businesses-break-1m.webp"
 articleType: "cluster"
@@ -93,6 +93,20 @@ The diagnosis decides the fix. A people problem gets managed. A systems problem 
 
 Most founders put this off until the pain forces them to do it. The ones who do it early gain an advantage that compounds.
 
+## Find the Bottleneck That Caps Your Business
+
+One bottleneck usually limits the whole operation. Fix it and the next constraint shows itself, so finding the main one is worth more than attacking all five breaks at once.
+
+Three questions find it in about an hour.
+
+**Where does work slow down most consistently?** Trace your core delivery process from signed client to paid invoice and mark where work waits. The delays that repeat every week are your bottlenecks. One-off fires are noise.
+
+**What comes to you that should not?** List everything that reaches you for approval or a decision in a normal week. The patterns show where the business was never set up to run without you.
+
+**What information is missing when someone needs it?** Ask your team what they keep having to hunt for or end up guessing. Their answers map your information problems, which usually trace back to tool sprawl or a handoff that drops context between delivery and billing.
+
+Then work through them in order. Fix the biggest bottleneck, give the fix a few weeks to settle, and move to the next one. If most of what you listed traces back to you personally, the [founder bottleneck](/founder-bottlenecks) diagnostic goes deeper on that one.
+
 ## What a $1M Operation Needs to Scale to $3M
 
 Four structural changes carry a business from $1M to $3M. Skip one and the other three carry extra load.
@@ -168,6 +182,10 @@ Revenue alone does not set the price. Buyers look at profit, how much of it depe
 ### At what revenue are you no longer a small business?
 
 There is no single number. Size standards vary by industry and by who is asking, and government definitions are often based on revenue or headcount depending on the sector. In practice, founders feel the shift well before any official label applies. Somewhere between 5 and 20 staff, the informal way of running things stops working.
+
+### Do cash flow problems come from operations?
+
+Often they do. A slow handoff between delivery and billing delays invoices, and a late invoice is a cash flow problem that started in operations. It is one of the first costs the financial visibility gap hides.
 
 ### Is hiring the answer when a business hits $1M?
 

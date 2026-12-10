@@ -151,6 +151,6 @@ Before asking whether to hire, ask whether you have built the thing that makes a
 
 ---
 
-*Related reading: [AI Operations for Small Businesses](/blog/ai-operations-for-small-businesses) · [Operational Bottlenecks That Kill Small Business Growth](/blog/operational-bottlenecks-that-kill-small-business-growth)*
+*Related reading: [AI Operations for Small Businesses](/blog/ai-operations-for-small-businesses) · [Why Small Businesses Break at $1M Revenue](/blog/why-small-businesses-break-at-1m-revenue)*
 
 If your business is growing but the operations are not keeping up, start with the [80/20 process audit](/fix-the-chaos).
