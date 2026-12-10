@@ -59,7 +59,7 @@ Trace a typical piece of work from intake to completion. Where does it slow down
 
 Those points of breakdown are where the operations problem lives. In most cases, they are solvable without adding headcount. Defining a clear process for the recurring work, creating a system for tracking what is in progress, establishing ownership so decisions do not all route upward, and documenting the standards that are currently held only in the founder's head, these changes resolve the bottleneck without increasing payroll.
 
-AI and automation tools extend this capacity further. Intake systems, automated follow-ups, workflow tools, and AI-assisted drafting or analysis can absorb a significant portion of what was previously being handled manually by people. The work gets done. The team's attention is freed for the work that requires judgment.
+[AI and automation](/blog/ai-automations-the-complete-guide) tools extend this capacity further. Intake systems, automated follow-ups, workflow tools, and AI-assisted drafting or analysis can absorb a significant portion of what was previously being handled manually by people. The work gets done. The team's attention is freed for the work that requires judgment.
 
 ---
 

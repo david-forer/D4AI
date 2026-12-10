@@ -15,7 +15,7 @@ That's the short answer. The longer one depends on who's using the title, becaus
 
 ## In Brief
 
-- An AI consultant finds where AI and automation can take manual work off your team, then builds the systems and hands them over to you.
+- An AI consultant finds where [AI and automation](/blog/ai-automations-the-complete-guide) can take manual work off your team, then builds the systems and hands them over to you.
 - The work runs in 5 stages: discovery and mapping, workflow design, implementation, training, and handoff.
 - In a small business, nearly all of the building uses off-the-shelf tools (automation platforms, AI models through their APIs, the CRM you already have). Custom software and custom models are rare at this size.
 - A first engagement usually runs about 90 days, from mapping in the first 2 weeks to a trained team running live systems by the end.
@@ -54,7 +54,7 @@ Workflow design is the stage that separates experienced consultants from new one
 
 That means answering a set of plain questions for every workflow on the list. What starts it? What data does it need, and where does that data live today? What does it produce, and where does the output go? What happens when an input arrives in an unexpected format, a connected tool is down for an hour, or a case shows up that nobody planned for?
 
-Then the decision points. Who approves what? Which steps need a human to check the output before the system acts? For a 7-person estate planning practice, an AI draft of an engagement letter goes to an attorney before it reaches the client, every single time, and that rule gets written into the design on day 1 of building. Where the cost of an error is high, human review is mandatory.
+Then the decision points. Who approves what? Which steps need a human to check the output before the system acts? For a 7-person [estate planning practice](/blog/ai-for-law-firms), an AI draft of an engagement letter goes to an attorney before it reaches the client, every single time, and that rule gets written into the design on day 1 of building. Where the cost of an error is high, human review is mandatory.
 
 Design time pays for itself. A workflow designed thoroughly takes less time to build, throws fewer surprises in testing and is easier for your team to maintain after the consultant leaves.
 

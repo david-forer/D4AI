@@ -113,7 +113,7 @@ When all five layers are working, the operational picture changes.
 
 Data flows without manual intervention. Defined workflows execute consistently without initiation overhead. AI generates drafts and surfaces insights on connected, current data. The founder has a real-time operational view without assembling it.
 
-The team's time shifts from execution and maintenance to judgment and relationships. The work that AI and automation cannot do gets done by people who are no longer occupied with the work that AI and automation can do.
+The team's time shifts from execution and maintenance to judgment and relationships. The work that [AI and automation](/blog/ai-automations-the-complete-guide) cannot do gets done by people who are no longer occupied with the work that AI and automation can do.
 
 That is what compounding operational gain looks like.
 

@@ -41,7 +41,7 @@ Most small businesses are overwhelmed by coordination work. They mistake it for 
 
 ## Where Systems Can Take Over
 
-AI and automation tools have matured to the point where the coordination layer is largely solvable without a person.
+[AI and automation](/blog/ai-automations-the-complete-guide) tools have matured to the point where the coordination layer is largely solvable without a person.
 
 **Intake and routing**: A structured intake form that feeds your project management system can receive a new request, create a task, assign an owner, set a due date, and notify the right people, all without anyone touching it manually.
 

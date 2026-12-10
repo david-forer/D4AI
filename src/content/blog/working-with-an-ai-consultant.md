@@ -70,7 +70,7 @@ Build follows design. The implementation timeline depends on the complexity of t
 
 The third phase is where engagements either stick or fall apart. The systems are running, but the team needs supported time with them before they become second nature. This phase involves active use with the consultant still available, iteration based on what the team encounters in real operation, and the gradual transfer of ownership from consultant to client. If an engagement has already fallen apart, [what to do when an AI project fails](/blog/what-to-do-when-an-ai-project-fails) walks through the salvage, restart or stop decision.
 
-By the end of this phase, the systems should be stable, the team should know how to use and troubleshoot them, and the documentation should be thorough enough for someone new to learn from without the consultant present. For a realistic picture of what the first 3 months look like from the client side, [what an AI consultant does in the first 90 days](/blog/what-does-an-ai-consultant-do) covers the common friction points and how to handle them.
+By the end of this phase, the systems should be stable, the team should know how to use and troubleshoot them, and the documentation should be thorough enough for someone new to learn from without the consultant present.
 
 ---
 
@@ -184,6 +184,6 @@ Watch how the first conversation starts. A good one asks how your business runs 
 
 If you are seriously considering an engagement, the most useful next step is a direct conversation about your specific business. Where the friction is, what the operational picture looks like, and whether an engagement makes sense given where you are right now. [Schedule a call.](https://calendly.com/david-j-forer/30min)
 
-If you have already been through an engagement and want to think about sustaining and extending what was built, [what happens after your AI engagement ends](/blog/realistic-results-from-ai-consulting) covers how to keep the momentum going without the consultant in the room.
+If you have already been through an engagement and want to think about sustaining and extending what was built, [who maintains an automation after it launches](/blog/who-maintains-an-automation-after-it-launches) covers how to keep it running without the consultant in the room.
 
 *Related reading: [AI Implementation Partner vs Consultant](/blog/ai-implementation-partner-vs-consultant) | [AI Marketing Agency vs AI Consultant](/blog/ai-marketing-agency-vs-ai-consultant)*

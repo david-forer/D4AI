@@ -69,7 +69,7 @@ The founder is in the governance layer, not the execution layer.
 
 The governance layer includes: setting the strategy, making judgment calls the system escalates, reviewing AI output at defined checkpoints, and maintaining the systems themselves.
 
-The execution layer runs on AI and automation: intake, routing, follow-up, reporting, document drafting, task creation. High-volume, defined, mechanical.
+The execution layer runs on [AI and automation](/blog/ai-automations-the-complete-guide): intake, routing, follow-up, reporting, document drafting, task creation. High-volume, defined, mechanical.
 
 The team focuses on the judgment-heavy work AI cannot do: client relationships, complex problem-solving, creative work, quality assurance, and the strategic work that moves the business forward.
 

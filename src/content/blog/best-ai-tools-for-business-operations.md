@@ -52,7 +52,7 @@ ClickUp, Asana or Notion handle projects and tasks. ClickUp and Asana are built 
 
 QuickBooks or Xero hold the financial record. Most small businesses already have one of these, and the question is whether invoices and payments in it match what the CRM says about each client.
 
-Industry software counts too. A home services company on Jobber or Housecall Pro, or a law firm on Clio, already owns a system of record for jobs or matters. The work is making it the one place that data lives, with everyone updating it.
+Industry software counts too. A home services company on Jobber or Housecall Pro, or a [law firm](/blog/ai-for-law-firms) on Clio, already owns a system of record for jobs or matters. The work is making it the one place that data lives, with everyone updating it.
 
 ### When It Is Worth It
 
