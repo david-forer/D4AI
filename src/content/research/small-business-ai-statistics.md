@@ -1,84 +1,92 @@
 ---
-title: "120+ Small Business AI Statistics for 2026"
-seoTitle: "Small Business AI Statistics for 2026 – 120+ Verified Numbers on Adoption, the Firm Size Gap, Results, Costs, Barriers and AI Policy, Each Linked to Its Primary Source – Forersight"
-description: "120+ verified small business AI statistics for 2026 on adoption, firm size, results, costs, barriers and AI policy, each linked to its source."
+title: "130+ Small Business AI Statistics for 2026"
+seoTitle: "Small Business AI Statistics for 2026 – 130+ Verified Numbers on Adoption, the Firm Size Gap, Results, Costs, Barriers and AI Policy, Each Linked to Its Primary Source – Forersight"
+description: "130+ verified small business AI statistics for 2026 on adoption, firm size, results, costs, barriers and AI policy, each linked to its source."
 pubDate: 2026-10-01T00:00:00Z
+updatedDate: 2026-12-10T00:00:00Z
 tags: ["ai-readiness"]
 heroImage: "/images/blog/small-business-ai-statistics.webp"
 ---
 
-Depending on which survey you read, somewhere between about 20% and 82% of US small businesses use AI. Both numbers are real. They measure different things.
+Depending on which survey you read, somewhere between about 25% and 84% of US small businesses use AI. Both numbers are real. They measure different things.
 
-This page collects 126 statistics on small business AI from 23 publishers, including the Census Bureau, the Federal Reserve, the US Chamber of Commerce, Intuit and Goldman Sachs. Every number links to the page that published it, and every one was checked against that page in October 2026.
+This page collects 137 statistics on small business AI from 27 publishers, including the Census Bureau, the Federal Reserve, the US Chamber of Commerce, Intuit and Goldman Sachs. Every number links to the page that published it, and every one was checked against that page when it was added, in October or December 2026.
 
 ## Key Takeaways
 
-- **19.8% of US businesses of all sizes used AI in a business function in the two weeks before the Census Bureau's May 2026 survey.** This is the strictest measure on the page: a nationally representative panel asking about recent use, not about ever trying a tool ([US Census Bureau, May 2026](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)).
+- **24.6% of US businesses of all sizes used AI in a business function in the two weeks before the Census Bureau survey that ended November 29, 2026.** This is the strictest measure on the page: a nationally representative panel asking about recent use, not about ever trying a tool ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)).
 - **77% of US small and midsize businesses reported using AI regularly by January 2026, up from 48% in mid-2024.** Intuit counts free tools and AI features built into software owners already pay for, which pulls the number up ([Intuit QuickBooks, May 2026](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf)).
 - **Just 43% of US businesses with two to nine employees used AI for work tasks in May 2026.** This is the bracket most founder-led service firms fall into ([US Chamber of Commerce Foundation, June 2026](https://www.uschamberfoundation.org/workforce/half-of-small-business-workers-use-ai-most-to-boost-productivity-not-automate-jobs)).
-- **Only 14% of small businesses in the Goldman Sachs 10,000 Small Businesses network said AI was fully embedded in their core operations in 2026.** Even in a network where 76% use AI, few have built it into how the business runs ([Goldman Sachs 10,000 Small Businesses, March 2026](https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it)).
+- **Only 15% of Goldman Sachs 10,000 Small Businesses graduates had fully integrated AI into their core operations in 2026, even though 86% used it.** Most have tried AI, and few have built it into how the business runs ([Goldman Sachs 10,000 Small Businesses, October 2026](https://www.goldmansachs.com/pdfs/community-transformation/small-business-ai-institute/ai-impact-report.pdf)).
 - **Just 6% of US small business workers who use AI used it to automate workflows with minimal human involvement in May 2026.** Almost all AI use at small firms is a person working faster, not a process running on its own ([US Chamber of Commerce Foundation, June 2026](https://www.uschamberfoundation.org/workforce/half-of-small-business-workers-use-ai-most-to-boost-productivity-not-automate-jobs)).
 - **78% of US businesses using AI said it improved their productivity in January 2026, up from 46% in July 2024.** The share seeing a productivity effect rose as owners gained experience with the tools ([Intuit QuickBooks, May 2026](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf)).
 - **Privacy and security concerns were the most cited barrier to AI adoption, named by 36% of US businesses in January 2026.** Intuit found the same top barrier in every country it tracked ([Intuit QuickBooks, May 2026](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf)).
-- **Just 36% of US small and mid-market business owners had written policies governing employee AI use in 2026.** Nearly two-thirds have no written rules ([Nationwide, September 2026](https://www.prnewswire.com/news-releases/nationwide-survey-businesses-are-using-ai-faster-than-they-are-managing-its-risks-302879106.html)).
+- **Only 36% of US small and mid-market business owners had written policies governing employee AI use in 2026.** Nearly two-thirds have no written rules ([Nationwide, September 2026](https://www.prnewswire.com/news-releases/nationwide-survey-businesses-are-using-ai-faster-than-they-are-managing-its-risks-302879106.html)).
 
 ## Why small business AI statistics disagree
 
-Small business AI adoption figures run from about 20% to over 80% because each survey defines both "small business" and "uses AI" differently. The Census Bureau asks every kind of business about recent use in a business function. Private surveys ask owners whether they use any AI tool at all, often within a network of engaged owners.
+Small business AI adoption figures run from about 25% to over 80% because each survey defines both "small business" and "uses AI" differently. The Census Bureau asks every kind of business about recent use in a business function. Private surveys ask owners whether they use any AI tool at all, often within a network of engaged owners.
 
 <figure>
-<img src="/images/blog/small-business-ai-statistics-fig1.svg" alt="Share of small businesses using AI, by survey: 19.8% in Census data against 77% in Intuit's survey and 82% in SBE Council's" width="820" loading="lazy" />
+<img src="/images/blog/small-business-ai-statistics-fig1.svg" alt="Share of small businesses using AI, by survey: 24.6% in Census data, 46% in the Federal Reserve survey, 67% in Gusto's, and 84% in Bank of America's" width="820" loading="lazy" />
 <figcaption>Chart: Forersight, from the surveys listed below. Free to use with a link to this page.</figcaption>
 </figure>
 
 | Survey | Headline figure | What counts as "using AI" | Who was asked |
 | --- | --- | --- | --- |
-| US Census Bureau BTOS | 19.8% | Used AI in a business function in the last two weeks | All US businesses, any size |
 | NFIB | 24% | Uses named AI tools for the business | NFIB members |
-| US Chamber of Commerce | 58% | Uses generative AI | Firms under 250 employees |
+| US Census Bureau BTOS | 24.6% | Used AI in a business function in the last two weeks | All US businesses, any size |
+| Federal Reserve Banks | 46% | The business or its employees currently use AI | Employer firms with 1 to 499 staff |
+| US Chamber of Commerce | 66% | Uses AI | Firms under 250 employees |
+| Gusto | 67% | Uses AI tools for at least some tasks, including experimenting | Firms with 24 or fewer employees |
 | Homebase | 74% | Using or piloting AI tools | Firms with 5 to 499 staff and hourly teams |
-| Goldman Sachs 10KSB | 76% | Currently using AI | Program participants |
 | Intuit QuickBooks | 77% | Uses AI regularly, including free and built-in tools | US small and midsize businesses |
 | SBE Council | 82% | Uses at least one AI tool | Firms with 2 to 99 employees |
+| Bank of America | 84% | Uses AI in some capacity | Small and mid-sized business owners |
+| Goldman Sachs 10KSB | 86% | Uses AI in the business | Program graduates |
 
 ### The strict measures
 
-- **19.8% of US businesses of all sizes used AI in a business function in the two weeks before the Census Bureau's May 2026 survey.** This is the strictest measure on the page: a nationally representative panel asking about recent use, not about ever trying a tool ([US Census Bureau, May 2026](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)).
+- **24.6% of US businesses of all sizes used AI in a business function in the two weeks before the Census Bureau survey that ended November 29, 2026.** This is the strictest measure on the page: a nationally representative panel asking about recent use, not about ever trying a tool ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)).
 - **Nearly a quarter (24%) of NFIB member small business owners used AI technologies in their business in 2025.** NFIB asked about named tools and polls its own members, many of them very small or without employees, which helps explain the low figure ([NFIB, June 2025](https://www.nfib.com/wp-content/uploads/2025/06/2025-NFIB-Technology-Survey.pdf)).
 - **39% of US small and midsize businesses used AI in 2024, up from 14% in 2023.** Verizon's 2025 edition found 38% actively integrating AI into operations, which suggests adoption flattened after the first jump ([Verizon Business, October 2024](https://www.verizon.com/about/news/verizon-business-state-of-small-business-survey-ai)).
 
 ### The broad measures
 
-- **58% of US small businesses said they use generative AI in 2025, up from 40% in 2024.** The US Chamber defines small as under 250 employees, so firms far larger than a 10-person shop sit inside this figure ([US Chamber of Commerce, August 2025](https://www.uschamber.com/technology/artificial-intelligence/u-s-chambers-latest-empowering-small-business-report-shows-majority-of-businesses-in-all-50-states-are-embracing-ai)).
+- **46% of US small employer firms said the business or its employees use AI, and another 15% planned to start within 12 months.** The Federal Reserve survey covers employer firms only, so owners working alone are left out ([Federal Reserve Banks, March 2026](https://www.fedsmallbusiness.org/reports/survey/2026/2026-report-on-employer-firms)).
+- **66% of US small businesses said they use AI in 2026, up from 58% in 2025 and 23% in 2023.** The US Chamber defines small as under 250 employees, so firms far larger than a 10-person shop sit inside this figure ([US Chamber of Commerce, October 2026](https://www.uschamber.com/assets/documents/Empowering-Small-Business-The-Impact-of-Technology-on-U.S.-Small-Business-Small-Business-Report-2026.pdf)).
+- **67% of US small businesses with 24 or fewer employees used AI tools for at least some tasks in 2026, including 19% who were only experimenting.** Gusto sells payroll software, and its sample is the closest match on this page to a business with 5 to 20 staff ([Gusto, November 2026](https://gusto.com/resources/gusto-insights/state-of-small-business-2026)).
 - **74% of US small business owners and managers were using or piloting AI tools in 2026.** Piloting is a low bar, and the sample is firms with 5 to 499 staff and hourly teams ([Homebase, September 2026](https://www.joinhomebase.com/blog/small-business-ai-gap-report)).
-- **76% of small businesses in the Goldman Sachs 10,000 Small Businesses network reported using AI in early 2026.** The sample is program participants who chose a growth education program, so it likely runs ahead of the average firm ([Goldman Sachs 10,000 Small Businesses, March 2026](https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it)).
 - **77% of US small and midsize businesses reported using AI regularly by January 2026, up from 48% in mid-2024.** Intuit counts free tools and AI features built into software owners already pay for, which pulls the number up ([Intuit QuickBooks, May 2026](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf)).
 - **82% of US small businesses with 2 to 99 employees used at least one AI tool in February 2026.** One tool of any kind counts, including AI features inside software the business already uses ([SBE Council, March 2026](https://sbecouncil.org/wp-content/uploads/2026/03/SBE-Technology-Use-Survey-March-2026-Final-2.pdf)).
+- **84% of US business owners in Bank of America's 2026 survey used AI in some capacity.** The sample includes mid-sized firms as well as small ones, and Bank of America sells business banking ([Bank of America, November 2026](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/11/bank-of-america-study-business-owners-bet-on-growth-and-ai-despi)).
+- **86% of Goldman Sachs 10,000 Small Businesses graduates surveyed in August 2026 used AI in their business, up from 56% two years earlier.** These are owners who chose a growth education program, so they likely run ahead of the average firm ([Goldman Sachs 10,000 Small Businesses, October 2026](https://www.goldmansachs.com/pdfs/community-transformation/small-business-ai-institute/ai-impact-report.pdf)).
 - **Only 20% of owners in Small Business Majority's network were using no AI tools at all in September 2026.** The network leans toward women- and minority-owned firms with fewer than 10 staff, and the sample is 222 owners ([Small Business Majority, September 2026](https://smallbusinessmajority.org/press-release/new-poll-record-percentage-small-businesses-report-increasing-expenses)).
 
 ### Counting workers instead of businesses
 
 - **Half of all workers at US small businesses used AI at work in May 2026.** This counts people, not companies, so one employee using a chatbot on their own counts even if the business has no AI plan ([US Chamber of Commerce Foundation, June 2026](https://www.uschamberfoundation.org/workforce/half-of-small-business-workers-use-ai-most-to-boost-productivity-not-automate-jobs)).
-- **75% of small and midsize businesses worldwide were at least experimenting with AI in late 2024.** This Salesforce figure is global, not US-only, and experimenting is the loosest definition in the set ([Salesforce, December 2024](https://www.salesforce.com/news/stories/smbs-ai-trends-2025/)).
+- **90% of small and midsize business leaders worldwide said their companies use AI in 2026, in Salesforce's seventh SMB trends survey.** This figure is global, includes firms much larger than 20 staff, and comes from a company that sells AI to this market ([Salesforce, December 2026](https://www.salesforce.com/news/stories/smb-ai-trends/)).
 
 ## How many small businesses use AI in 2026
 
-Most surveys of owners now find a majority using some form of AI, while the Census Bureau's stricter question puts all US businesses near one in five. Growth continues, but the official data shows a steady climb rather than a jump.
+Most surveys of owners now find a majority using some form of AI, while the Census Bureau's stricter question puts all US businesses near one in four. The official figure is still climbing steadily, a few points at a time.
 
 <figure>
-<img src="/images/blog/small-business-ai-statistics-fig2.svg" alt="US businesses using AI by sector: Information 39.7%, Finance and Insurance 33.9%, Retail around 14%" width="820" loading="lazy" />
+<img src="/images/blog/small-business-ai-statistics-fig2.svg" alt="US businesses using AI by sector, late November 2026: Information 45.9%, Finance and Insurance 37.5%, all businesses 24.6%, Retail 19.0%" width="820" loading="lazy" />
 <figcaption>Chart: Forersight, from US Census Bureau data. Free to use with a link to this page.</figcaption>
 </figure>
 
 ### The official count
 
-- **Between 20% and 23% of US businesses expected to be using AI within six months, according to Census data from December 2025 to May 2026.** Expected use runs only a few points ahead of current use, so the official measure shows steady growth rather than a surge ([US Census Bureau, May 2026](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)).
-- **39.7% of US businesses in the Information sector used AI as of May 2026, about double the 19.8% national rate.** Sectors built on writing and analysis adopt first ([US Census Bureau, May 2026](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)).
-- **33.9% of US Finance and Insurance businesses used AI as of May 2026.** Finance sits second only to the Information sector in the Census data ([US Census Bureau, May 2026](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)).
-- **Around 14% of US retail businesses used AI in spring 2026, and about 17% expected to within six months.** Retail runs below the national rate, which matters for owners comparing themselves with headline figures ([US Census Bureau, May 2026](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)).
+- **28.3% of US businesses expected to be using AI within the next six months, in the Census survey that ended November 29, 2026.** Expected use runs only a few points ahead of the 24.6% using it now, so the official measure shows steady growth ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)).
+- **45.9% of US businesses in the Information sector used AI as of late November 2026, nearly double the 24.6% national rate.** Sectors built on writing and analysis adopt first ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)).
+- **37.5% of US Finance and Insurance businesses used AI as of late November 2026.** Education and professional services now report higher rates than finance in the same data ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)).
+- **19.0% of US retail businesses used AI as of late November 2026, and 23.0% expected to within six months.** Retail still runs below the national rate, which matters for owners comparing themselves with headline figures ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)).
 
 ### Year-over-year change
 
+- **17.3% of US businesses used AI in the Census survey that ended November 30, 2025, against 24.6% a year later.** The official measure is still climbing on the government's own question ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)).
 - **64% of US small business owners and managers were using or piloting AI in 2025, the year before Homebase's 74% reading.** That 10-point rise in one year came from the same survey design ([Homebase, September 2026](https://www.joinhomebase.com/blog/small-business-ai-gap-report)).
 - **69% of small businesses in Small Business Majority's network used some kind of AI technology, according to research published in August 2024.** By September 2026 the share of that network using no AI at all had fallen to 20% ([Small Business Majority, August 2024](https://smallbusinessmajority.org/press-release/new-research-report-half-smallest-businesses-don-t-utilize-ai-one-third-do-not-have-business-website)).
 - **Half of small businesses under $100,000 in revenue used AI in Small Business Majority's 2024 research, against 8 in 10 (78%) above that level.** The revenue gap shows up again in the 2026 data below ([Small Business Majority, August 2024](https://smallbusinessmajority.org/press-release/new-research-report-half-smallest-businesses-don-t-utilize-ai-one-third-do-not-have-business-website)).
@@ -88,7 +96,7 @@ Most surveys of owners now find a majority using some form of AI, while the Cens
 - **62% of US small businesses not yet using AI said they were still interested in 2026.** Most holdouts have not ruled AI out. They are waiting for a reason to start ([Homebase, September 2026](https://www.joinhomebase.com/blog/small-business-ai-gap-report)).
 - **Fourteen percent of NFIB small businesses not using AI in 2025 planned to use an AI product soon.** Among NFIB's mostly very small members, interest among non-users stays modest ([NFIB, June 2025](https://www.nfib.com/wp-content/uploads/2025/06/2025-NFIB-Technology-Survey.pdf)).
 - **62% of US small businesses using AI expected to increase their AI spending over the next year, and only 3% expected to cut it.** Spending intent among current users points one way ([SBE Council, March 2026](https://sbecouncil.org/wp-content/uploads/2026/03/SBE-Technology-Use-Survey-March-2026-Final-2.pdf)).
-- **78% of growing small and midsize businesses planned to increase AI investment, against 55% of declining ones, in a global 2024 Salesforce survey.** Firms that are already growing spend more on AI, which makes AI results hard to separate from momentum ([Salesforce, December 2024](https://www.salesforce.com/news/stories/smbs-ai-trends-2025/)).
+- **89% of small and midsize business leaders expected their company's AI investment to increase over the next year, up from 72% in 2024.** The Salesforce sample is global, so read it alongside the US spending figures on this page ([Salesforce, December 2026](https://www.salesforce.com/news/stories/smb-ai-trends/)).
 - **58% of small business workers who use AI used it on a more regular basis in May 2026.** The rest use it occasionally, so worker adoption figures overstate daily use ([US Chamber of Commerce Foundation, June 2026](https://www.uschamberfoundation.org/workforce/half-of-small-business-workers-use-ai-most-to-boost-productivity-not-automate-jobs)).
 
 ## The firm size gap in AI adoption
@@ -102,13 +110,14 @@ The smaller the business, the less likely it uses AI. That holds in Census data,
 
 ### By number of employees
 
-- **Less than 20% of US firms with four or fewer employees reported using AI between December 2025 and May 2026.** The smallest firms are where the official data shows the least movement ([US Census Bureau, May 2026](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)).
+- **23.2% of US firms with one to four employees used AI as of late November 2026, the lowest rate of any size group in the Census data.** The smallest firms are where the official data shows the least use ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)).
+- **24.6% of US firms with 5 to 9 employees and 25.5% of firms with 10 to 19 employees used AI as of late November 2026.** On the strictest measure, about three in four firms this size did not report using it ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)).
 - **Just 43% of US businesses with two to nine employees used AI for work tasks in May 2026.** This is the bracket most founder-led service firms fall into ([US Chamber of Commerce Foundation, June 2026](https://www.uschamberfoundation.org/workforce/half-of-small-business-workers-use-ai-most-to-boost-productivity-not-automate-jobs)).
 - **59% of US businesses with 100 to 249 employees used AI for work tasks in May 2026.** The gap to the smallest firms is 16 points in the same survey ([US Chamber of Commerce Foundation, June 2026](https://www.uschamberfoundation.org/workforce/half-of-small-business-workers-use-ai-most-to-boost-productivity-not-automate-jobs)).
 - **57% of US businesses with 5 to 9 employees were using or piloting AI in 2026.** That is the lowest size band in Homebase's survey ([Homebase, September 2026](https://www.joinhomebase.com/blog/small-business-ai-gap-report)).
 - **84% of US businesses with 50 to 99 employees were using or piloting AI in 2026.** A 27-point gap separates them from firms with 5 to 9 staff ([Homebase, September 2026](https://www.joinhomebase.com/blog/small-business-ai-gap-report)).
-- **32% of US firms with 100 to 249 employees used AI in May 2026.** Adoption drops with each step down in firm size ([US Census Bureau, May 2026](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)).
-- **37% of US firms with 250 or more employees used AI in their operations in May 2026.** That is nearly double the all-business rate ([US Census Bureau, May 2026](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)).
+- **39.0% of US firms with 100 to 249 employees used AI as of late November 2026.** In the Census data, adoption climbs with each size band up to this one ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)).
+- **38.7% of US firms with 250 or more employees used AI as of late November 2026, about 1.6 times the all-business rate.** The largest firms now sit level with the 100 to 249 band ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)).
 
 ### By revenue
 
@@ -132,8 +141,9 @@ Most small businesses that use AI use it as a personal assistant for one person 
 
 ### How deep the use goes
 
-- **Only 14% of small businesses in the Goldman Sachs 10,000 Small Businesses network said AI was fully embedded in their core operations in 2026.** Even in a network where 76% use AI, few have built it into how the business runs ([Goldman Sachs 10,000 Small Businesses, March 2026](https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it)).
-- **Just 9% of small and midsize businesses had fully embedded AI into strategy, operations and decision-making in late 2025.** That global figure sits close to the 14% Goldman Sachs found among US small businesses ([SAS and IDC, May 2026](https://www.sas.com/content/dam/sasdam/documents/20260302/ai-for-smbs-closing-the-readiness-reality-gap-full-report.pdf)).
+- **Only 15% of Goldman Sachs 10,000 Small Businesses graduates had fully integrated AI into their core operations in 2026, even though 86% used it.** Most have tried AI, and few have built it into how the business runs ([Goldman Sachs 10,000 Small Businesses, October 2026](https://www.goldmansachs.com/pdfs/community-transformation/small-business-ai-institute/ai-impact-report.pdf)).
+- **7% of US small employer firms that use AI had fully integrated it into the business, while 44% had partially integrated it and about half were experimenting.** That matches the low integration rates Goldman Sachs and SAS report ([Federal Reserve Banks, March 2026](https://www.fedsmallbusiness.org/reports/survey/2026/2026-report-on-employer-firms)).
+- **Just 9% of small and midsize businesses had fully embedded AI into strategy, operations and decision-making in late 2025.** That global figure sits close to the 15% Goldman Sachs found among its US graduates in 2026 ([SAS and IDC, May 2026](https://www.sas.com/content/dam/sasdam/documents/20260302/ai-for-smbs-closing-the-readiness-reality-gap-full-report.pdf)).
 - **Just 6% of US small business workers who use AI used it to automate workflows with minimal human involvement in May 2026.** Almost all AI use at small firms is a person working faster, not a process running on its own ([US Chamber of Commerce Foundation, June 2026](https://www.uschamberfoundation.org/workforce/half-of-small-business-workers-use-ai-most-to-boost-productivity-not-automate-jobs)).
 - **64% of US small business workers who use AI said their primary application was personal productivity, such as drafting, summarizing and brainstorming.** The gain stays with the person, and the business process does not change ([US Chamber of Commerce Foundation, June 2026](https://www.uschamberfoundation.org/workforce/half-of-small-business-workers-use-ai-most-to-boost-productivity-not-automate-jobs)).
 - **37% of small and midsize businesses were still experimenting with AI in isolated ways in late 2025.** Experiments in one team rarely change how the whole business runs ([SAS and IDC, May 2026](https://www.sas.com/content/dam/sasdam/documents/20260302/ai-for-smbs-closing-the-readiness-reality-gap-full-report.pdf)).
@@ -172,9 +182,9 @@ Writing, research and marketing lead every survey of small business AI use. Thes
 
 ### By tool
 
-- **44% of US small businesses used generative AI chatbots in 2025.** Chatbots were the most common AI tool type in the US Chamber survey ([US Chamber of Commerce, August 2025](https://www.uschamber.com/assets/documents/Empowering-Small-Business-Report-2025.pdf)).
-- **20% of US small businesses used AI coding tools to write or check code in 2025, according to the US Chamber.** Coding help has spread well beyond software firms ([US Chamber of Commerce, August 2025](https://www.uschamber.com/assets/documents/Empowering-Small-Business-Report-2025.pdf)).
-- **16% of US small businesses used AI image creation tools in 2025.** Image tools trail chatbots by a wide margin ([US Chamber of Commerce, August 2025](https://www.uschamber.com/assets/documents/Empowering-Small-Business-Report-2025.pdf)).
+- **41% of US small businesses used generative AI chatbots in 2026.** Chatbots remain the most common AI tool type in the US Chamber survey ([US Chamber of Commerce, October 2026](https://www.uschamber.com/assets/documents/Empowering-Small-Business-The-Impact-of-Technology-on-U.S.-Small-Business-Small-Business-Report-2026.pdf)).
+- **26% of US small businesses used AI coding tools in 2026, according to the US Chamber.** Coding help has spread well beyond software firms ([US Chamber of Commerce, October 2026](https://www.uschamber.com/assets/documents/Empowering-Small-Business-The-Impact-of-Technology-on-U.S.-Small-Business-Small-Business-Report-2026.pdf)).
+- **22% of US small businesses used AI image creation tools in 2026.** Image tools trail chatbots by a wide margin ([US Chamber of Commerce, October 2026](https://www.uschamber.com/assets/documents/Empowering-Small-Business-The-Impact-of-Technology-on-U.S.-Small-Business-Small-Business-Report-2026.pdf)).
 
 ### Marketing and customer work
 
@@ -191,7 +201,7 @@ Writing, research and marketing lead every survey of small business AI use. Thes
 
 ## What results small business owners report from AI
 
-Owners who use AI mostly report productivity gains. Fewer report revenue gains, cost savings or a shorter workday. Every figure in this section is self-reported by owners, not measured from their books.
+Owners who use AI mostly report productivity gains. Fewer report revenue gains, cost savings or a shorter workday. Apart from the JPMorganChase Institute figure, which comes from bank transaction data, every figure in this section is self-reported by owners.
 
 <figure>
 <img src="/images/blog/small-business-ai-statistics-fig6.svg" alt="What US businesses using AI report: 78% more productive, 43% revenue up, 29% costs down, 27% shorter workday, 17% hired more" width="820" loading="lazy" />
@@ -214,21 +224,23 @@ Owners who use AI mostly report productivity gains. Fewer report revenue gains, 
 - **29% of US businesses reported that AI reduced their costs in January 2026.** Cost savings show up for fewer firms than productivity gains ([Intuit QuickBooks, May 2026](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf)).
 - **67% of Goldman Sachs 10,000 Small Businesses participants expected AI to increase revenue.** Expectation runs ahead of the 43% reporting AI-driven revenue gains in Intuit's separate survey ([Goldman Sachs 10,000 Small Businesses, March 2026](https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it)).
 - **39% of US employer firms using AI said it improved the quality of their goods and services.** Quality gains trail productivity gains by a wide margin ([Federal Reserve Banks, March 2026](https://www.fedsmallbusiness.org/reports/survey/2026/2026-report-on-employer-firms)).
+- **US small businesses that paid for AI regularly took in about $47,000 more in their first year than similar firms that had only tried it.** Expenses rose alongside revenue, and the bank transaction data shows a link without proving that AI caused the growth ([JPMorganChase Institute, December 2026](https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/scaling-up-estimating-small-business-financials-after-ai-use)).
 
 ### Time
 
-- **27% of US businesses using AI said it shortened their workday in January 2026, while 8% said it got longer.** For most owners AI has not yet given hours back ([Intuit QuickBooks, May 2026](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf)).
+- **48% of US small businesses using AI saved at least 4 hours a week, and 14% saved 10 hours or more.** Bluevine sells business banking, and the hours are owners' own estimates ([Bluevine, July 2026](https://www.bluevine.com/blog/small-business-ai-trends-report-2026)).
+- **27% of US businesses using AI said it shortened their workday in January 2026, while 8% said it got longer.** Saving hours on tasks does not always mean a shorter day ([Intuit QuickBooks, May 2026](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf)).
 
 ### Jobs
 
 - **17% of US businesses said AI increased employment at their business in January 2026, against 4% who said it led to cuts.** AI is adding roles at small firms more often than removing them ([Intuit QuickBooks, May 2026](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf)).
 - **AI-related employment decreases occurred in only 2% of US firms using AI, according to a Census Bureau study of more than 117,000 firms covering November 2025 to January 2026.** The same study found most users (66%) rely on AI only to augment tasks ([US Census Bureau, April 2026](https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf)).
-- **82% of US small businesses using AI increased their workforce over the past year, according to the US Chamber in 2025.** Hiring and AI adoption rose together in this data, which does not show that AI caused the hiring ([US Chamber of Commerce, August 2025](https://www.uschamber.com/assets/documents/Empowering-Small-Business-Report-2025.pdf)).
+- **47% of US small businesses said AI is creating jobs at their business in 2026, while 6% said it is enabling headcount reductions.** The US Chamber asked a different question in 2025, so read the two years separately ([US Chamber of Commerce, October 2026](https://www.uschamber.com/assets/documents/Empowering-Small-Business-The-Impact-of-Technology-on-U.S.-Small-Business-Small-Business-Report-2026.pdf)).
 - **Eighty-seven percent of those business owners said AI augments rather than replaces employees.** Owners at this size mostly see AI as help for the team they already have ([Goldman Sachs 10,000 Small Businesses, March 2026](https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it)).
 
 ### Global comparisons
 
-- **87% of small and midsize businesses with AI said it helped them scale operations, in a global 2024 Salesforce survey.** The same survey found 86% saw improved margins ([Salesforce, December 2024](https://www.salesforce.com/news/stories/smbs-ai-trends-2025/)).
+- **94% of small and midsize business leaders using AI said it lets their team take on workloads that once required more staff, in a global 2026 Salesforce survey.** Salesforce sells AI products to this market, which is worth knowing when reading this figure ([Salesforce, December 2026](https://www.salesforce.com/news/stories/smb-ai-trends/)).
 - **91% of small and midsize businesses with AI said it boosts their revenue, in a global 2024 Salesforce survey.** Salesforce sells AI products to this market, and the sample spans four regions ([Salesforce, January 2025](https://www.salesforce.com/news/stories/smbs-ai-trends-2025/)).
 
 ## Time and cost: the admin load AI is aimed at
@@ -236,7 +248,7 @@ Owners who use AI mostly report productivity gains. Fewer report revenue gains, 
 Small business owners spend a large share of their week on admin, and AI spending at this size is modest. The clearest returns show up in routine work such as scheduling, payroll and getting paid.
 
 <figure>
-<img src="/images/blog/small-business-ai-statistics-fig7.svg" alt="Unpaid invoices at US small businesses: 56% owed money on unpaid invoices and 47% with invoices more than 30 days overdue" width="820" loading="lazy" />
+<img src="/images/blog/small-business-ai-statistics-fig7.svg" alt="Getting paid at US small businesses in 2026: 59% have invoices overdue by 30 days or more, 49% say payment processing times create cash-flow gaps, 39% say one late payment made payroll or bills hard to cover" width="820" loading="lazy" />
 <figcaption>Chart: Forersight, from Intuit QuickBooks data. Free to use with a link to this page.</figcaption>
 </figure>
 
@@ -251,8 +263,10 @@ Small business owners spend a large share of their week on admin, and AI spendin
 ### Getting paid
 
 - **Over half (56%) of US small businesses were owed money from unpaid invoices in January 2025.** Chasing payment is one of the clearest admin jobs to automate ([Intuit QuickBooks, May 2025](https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2025/)).
-- **47% of US small businesses had a portion of their invoices overdue by more than 30 days in January 2025.** Late invoices tie up cash a small business cannot easily replace ([Intuit QuickBooks, May 2025](https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2025/)).
-- **US small businesses owed money on unpaid invoices were owed $17.5K on average.** That is cash sitting outside the business after the work is already done ([Intuit QuickBooks, May 2025](https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2025/)).
+- **59% of US small businesses had invoices overdue by 30 days or more in 2026, up from 47% a year earlier.** Late invoices tie up cash a small business cannot easily replace ([Intuit QuickBooks, July 2026](https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2026/)).
+- **US small businesses with unpaid invoices were owed $17.7K on average in 2026.** That is cash sitting outside the business after the work is already done ([Intuit QuickBooks, July 2026](https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2026/)).
+- **39% of US small business owners said one late payment made it hard to cover payroll or bills in the past year.** A single missed invoice can stall the rest of the month ([Intuit QuickBooks, July 2026](https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2026/)).
+- **49% of US small business owners said standard payment processing times create critical or moderate cash-flow gaps.** Getting paid still leaves a wait before the money can be used ([Intuit QuickBooks, July 2026](https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2026/)).
 
 ### What AI saves and costs
 
@@ -315,6 +329,7 @@ In most small businesses, staff started using AI before the business wrote any r
 - **Only 27% of US business owners said their businesses had rules on what company or customer information can be entered into AI tools.** Client data is the risk most owners have not addressed ([Nationwide, September 2026](https://www.prnewswire.com/news-releases/nationwide-survey-businesses-are-using-ai-faster-than-they-are-managing-its-risks-302879106.html)).
 - **More than a third (35%) of US small and mid-market business owners believed employees were using unauthorized AI tools for work in 2026.** Owners already suspect the problem their policies do not cover ([Nationwide, September 2026](https://www.prnewswire.com/news-releases/nationwide-survey-businesses-are-using-ai-faster-than-they-are-managing-its-risks-302879106.html)).
 - **37% of US small and mid-market businesses provided training on responsible AI use.** Training lags use in every survey on this page ([Nationwide, September 2026](https://www.prnewswire.com/news-releases/nationwide-survey-businesses-are-using-ai-faster-than-they-are-managing-its-risks-302879106.html)).
+- **74% of Goldman Sachs 10,000 Small Businesses graduates who use AI had no formal policy for how employees use it in 2026.** Even in a growth-focused network, most firms using AI have no written rules for staff ([Goldman Sachs 10,000 Small Businesses, October 2026](https://www.goldmansachs.com/pdfs/community-transformation/small-business-ai-institute/ai-impact-report.pdf)).
 
 ### Staff-led adoption
 
@@ -360,7 +375,7 @@ Owners report productivity gains far more often than cost savings or a shorter w
 
 ### What percentage of small businesses use AI?
 
-It depends on the survey's definition. The Census Bureau's strict measure covers all US businesses. **19.8% of US businesses of all sizes used AI in a business function in the two weeks before the Census Bureau's May 2026 survey.** This is the strictest measure on the page: a nationally representative panel asking about recent use, not about ever trying a tool ([US Census Bureau, May 2026](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)). Surveys of small business owners that count any AI tool find a large majority. **82% of US small businesses with 2 to 99 employees used at least one AI tool in February 2026.** One tool of any kind counts, including AI features inside software the business already uses ([SBE Council, March 2026](https://sbecouncil.org/wp-content/uploads/2026/03/SBE-Technology-Use-Survey-March-2026-Final-2.pdf)).
+It depends on the survey's definition. The Census Bureau's strict measure covers all US businesses. **24.6% of US businesses of all sizes used AI in a business function in the two weeks before the Census Bureau survey that ended November 29, 2026.** This is the strictest measure on the page: a nationally representative panel asking about recent use, not about ever trying a tool ([US Census Bureau, December 2026](https://www.census.gov/hfp/btos/data)). Surveys of small business owners that count any AI tool find a large majority. **82% of US small businesses with 2 to 99 employees used at least one AI tool in February 2026.** One tool of any kind counts, including AI features inside software the business already uses ([SBE Council, March 2026](https://sbecouncil.org/wp-content/uploads/2026/03/SBE-Technology-Use-Survey-March-2026-Final-2.pdf)).
 
 ### How much do small businesses spend on AI?
 
@@ -372,7 +387,7 @@ Trust and know-how matter more than price. **Data privacy and security concerns 
 
 ### Does AI save small businesses time?
 
-Some, but less than the adoption figures suggest. **27% of US businesses using AI said it shortened their workday in January 2026, while 8% said it got longer.** For most owners AI has not yet given hours back ([Intuit QuickBooks, May 2026](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf)). The clearest time savings show up in routine admin. **US owners using AI for both scheduling and payroll saved an estimated 7.7 hours a month in 2026.** That is about two hours a week from two admin tasks alone ([Homebase, September 2026](https://www.joinhomebase.com/blog/small-business-ai-gap-report)).
+Some, but less than the adoption figures suggest. **27% of US businesses using AI said it shortened their workday in January 2026, while 8% said it got longer.** Saving hours on tasks does not always mean a shorter day ([Intuit QuickBooks, May 2026](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf)). The clearest time savings show up in routine admin. **US owners using AI for both scheduling and payroll saved an estimated 7.7 hours a month in 2026.** That is about two hours a week from two admin tasks alone ([Homebase, September 2026](https://www.joinhomebase.com/blog/small-business-ai-gap-report)).
 
 ### Are smaller businesses less likely to use AI?
 
@@ -384,36 +399,42 @@ Most do not. **25% of US small businesses using AI lacked formal review procedur
 
 ## Methodology
 
-We logged 129 candidate figures from primary sources: government datasets, Federal Reserve research, business association surveys and published research from companies that ran their own surveys. 3 were dropped as duplicates or off-topic, and duplicate figures found by more than one researcher were merged before logging. The 126 statistics on this page come from 23 publishers across 25 source domains.
+We logged 160 candidate figures from primary sources: government datasets, Federal Reserve research, business association surveys and published research from companies that ran their own surveys. 23 are no longer used, because they were duplicates, off-topic or replaced by a newer edition of the same survey, and duplicate figures found by more than one researcher were merged before logging. The 137 statistics on this page come from 27 publishers across 29 source domains.
 
-Every figure was checked against its source in October 2026. A script confirmed that a verbatim passage containing each number appears on the cited page or PDF. Where a site blocked scripted access, the passage was checked in a browser. No number on this page is rounded or restated differently from its source.
+Every figure was checked against its source when it was added: the first set in October 2026, and the newer editions and sources in December 2026. A script confirmed that a verbatim passage containing each number appears on the cited page or PDF. Where a site blocked scripted access, the passage was checked in a browser. Census Bureau figures were read from the Business Trends and Outlook Survey download files linked from its data page. No number on this page is rounded or restated differently from its source.
 
 Where a survey covers more than the US, or comes from a company that sells products in this market, the statistic says so. Unlike samples are never averaged. The comparison chart in the first section shows headline figures side by side to explain why they differ, not to combine them. Results that owners report about their own business are self-reported, not measured outcomes.
+
+The Census Bureau now labels its question Super Intelligence or SI, formerly referred to as Artificial Intelligence or AI. This page still calls it AI.
 
 This page is reviewed every 90 days, and newer editions of recurring surveys replace older figures when they are published.
 
 ## Sources
 
+- Bank of America: [Bank of America Study: Business Owners Bet on Growth and AI Despite Rising Costs (November 2026)](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/11/bank-of-america-study-business-owners-bet-on-growth-and-ai-despi)
+- Bluevine: [2026 Business Owner AI Trends Report (July 2026)](https://www.bluevine.com/blog/small-business-ai-trends-report-2026)
 - business.com: [Time Trapped: The Productivity Crisis Facing Small Business Leaders (June 2025)](https://www.business.com/articles/productivity-crisis-facing-small-business-leaders/)
 - Constant Contact: [The Rise of the SMB Creator: How Small Businesses Are Leveraging Social Media and AI to Capture Consumer Attention (June 2026)](https://www.constantcontact.com/news/2026-06-10-the-rise-of-the-smb-creator-how-small-businesses-are-leveraging-social-media-and-ai-to-capture-consumer-attention)
 - Federal Reserve Banks: [2026 Report on Employer Firms: Findings from the 2025 Small Business Credit Survey (March 2026)](https://www.fedsmallbusiness.org/reports/survey/2026/2026-report-on-employer-firms)
-- Goldman Sachs 10,000 Small Businesses: [Small Business Owners Plan to Grow, Bullish on AI Productivity Despite Concerns Over Government Shutdown (October 2025)](https://www.goldmansachs.com/pressroom/press-releases/2025/small-business-owners-plan-to-grow), [Survey: Small Businesses Embrace AI: But Need Training and Support to Fully Harness It (March 2026)](https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it)
+- Goldman Sachs 10,000 Small Businesses: [Small Business Owners Plan to Grow, Bullish on AI Productivity Despite Concerns Over Government Shutdown (October 2025)](https://www.goldmansachs.com/pressroom/press-releases/2025/small-business-owners-plan-to-grow), [Survey: Small Businesses Embrace AI: But Need Training and Support to Fully Harness It (March 2026)](https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it), [Goldman Sachs 10,000 Small Businesses AI Impact Report (October 2026)](https://www.goldmansachs.com/pdfs/community-transformation/small-business-ai-institute/ai-impact-report.pdf)
+- Gusto: [2026 State of Small Business (November 2026)](https://gusto.com/resources/gusto-insights/state-of-small-business-2026)
 - Homebase: [2026 Main Street AI Gap Report (September 2026)](https://www.joinhomebase.com/blog/small-business-ai-gap-report)
 - ICIC: [AI in Business: How Small Business Owners Are Learning, Using, and Navigating Challenges with AI Tools (February 2025)](https://icic.org/wp-content/uploads/2025/02/ICIC_AI-In-Business_Report.pdf)
-- Intuit QuickBooks: [2025 US Small Business Late Payments Report (May 2025)](https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2025/), [2026 AI Impact Report (May 2026)](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf), [2026 AI Impact Report: How AI Is Impacting Business Revenue and Productivity (September 2026)](https://www.intuit.com/blog/global-stories/ai-impact-report/)
+- Intuit QuickBooks: [2025 US Small Business Late Payments Report (May 2025)](https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2025/), [2026 AI Impact Report (May 2026)](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf), [2026 Small Business Late Payments Report (July 2026)](https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2026/), [2026 AI Impact Report: How AI Is Impacting Business Revenue and Productivity (September 2026)](https://www.intuit.com/blog/global-stories/ai-impact-report/)
+- JPMorganChase Institute: [Scaling Up: Estimating Small Business Financials After AI Use (December 2026)](https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/scaling-up-estimating-small-business-financials-after-ai-use)
 - Microsoft and LinkedIn: [Workers worldwide are embracing AI, especially in small and medium-size businesses (June 2024)](https://www.microsoft.com/en-us/microsoft-365/blog/2024/06/05/workers-worldwide-are-embracing-ai-especially-in-small-and-medium-size-businesses/)
 - Nationwide: [Nationwide Survey: Businesses Are Using AI Faster Than They Are Managing Its Risks (September 2026)](https://www.prnewswire.com/news-releases/nationwide-survey-businesses-are-using-ai-faster-than-they-are-managing-its-risks-302879106.html)
 - NFIB: [Small Business and Technology 2025 (June 2025)](https://www.nfib.com/wp-content/uploads/2025/06/2025-NFIB-Technology-Survey.pdf)
 - OECD: [AI adoption by small and medium-sized enterprises: OECD discussion paper for the G7 (December 2025)](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/12/ai-adoption-by-small-and-medium-sized-enterprises_9c48eae6/426399c1-en.pdf), [Empowering SMEs in the age of AI: The 2026 OECD D4SME Survey (April 2026)](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/empowering-smes-in-the-age-of-ai_7f58652c/bf5a9816-en.pdf)
 - Reco: [2025 State of Shadow AI Report (August 2025)](https://www.reco.ai/state-of-shadow-ai-report)
-- Salesforce: [New Research Reveals SMBs with AI Adoption See Stronger Revenue Growth (December 2024)](https://www.salesforce.com/news/stories/smbs-ai-trends-2025/)
+- Salesforce: [New Research Reveals SMBs with AI Adoption See Stronger Revenue Growth (January 2025)](https://www.salesforce.com/news/stories/smbs-ai-trends-2025/), [SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise (December 2026)](https://www.salesforce.com/news/stories/smb-ai-trends/)
 - SAS and IDC: [AI for SMBs: Closing the Readiness-Reality Gap (May 2026)](https://www.sas.com/content/dam/sasdam/documents/20260302/ai-for-smbs-closing-the-readiness-reality-gap-full-report.pdf)
 - SBE Council: [Small Business Technology Use Survey, March 2026 (March 2026)](https://sbecouncil.org/wp-content/uploads/2026/03/SBE-Technology-Use-Survey-March-2026-Final-2.pdf)
 - Slack: [Small Business Owners Lose 1.5 Hours Daily to Wasted Time, Slack Survey Finds (August 2024)](https://www.salesforce.com/news/stories/small-business-productivity-trends-2024/)
 - Small Business Majority: [New Research Report: Half of the Smallest Businesses Don't Utilize AI, One-Third do not Have a Business Website (August 2024)](https://smallbusinessmajority.org/press-release/new-research-report-half-smallest-businesses-don-t-utilize-ai-one-third-do-not-have-business-website), [New Poll: Record Percentage of Small Businesses Report Increasing Expenses (Voice of Main Street, Q3 2026) (September 2026)](https://smallbusinessmajority.org/press-release/new-poll-record-percentage-small-businesses-report-increasing-expenses)
 - Thryv: [AI Adoption Among Small Businesses Surges 41% in 2025 According to New Survey from Thryv (July 2025)](https://investor.thryv.com/news/news-details/2025/AI-Adoption-Among-Small-Businesses-Surges-41-in-2025-According-to-New-Survey-from-Thryv/)
 - Time etc: [The Big Price Of Small Tasks (November 2023)](https://www.timeetc.com/resources/how-to-achieve-more/the-big-price-of-small-tasks-how-entrepreneurs-may-be-unwittingly-keeping-their-businesses-small/)
-- US Census Bureau: [The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks (CES-WP-26-25) (April 2026)](https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf), [AI Use at U.S. Businesses: Large Firms With at Least 20 Employees Biggest AI Users (May 2026)](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)
-- US Chamber of Commerce: [Empowering Small Business: The Impact of Technology on U.S. Small Business (2025) (August 2025)](https://www.uschamber.com/technology/artificial-intelligence/u-s-chambers-latest-empowering-small-business-report-shows-majority-of-businesses-in-all-50-states-are-embracing-ai), [Empowering Small Business: The Impact of Technology on U.S. Small Business (2025) (August 2025)](https://www.uschamber.com/assets/documents/Empowering-Small-Business-Report-2025.pdf)
+- US Census Bureau: [The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks (CES-WP-26-25) (April 2026)](https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf), [Business Trends and Outlook Survey Data (December 2026)](https://www.census.gov/hfp/btos/data)
+- US Chamber of Commerce: [Empowering Small Business: The Impact of Technology on U.S. Small Business (2025) (August 2025)](https://www.uschamber.com/assets/documents/Empowering-Small-Business-Report-2025.pdf), [Empowering Small Business: The Impact of Technology on U.S. Small Business (2026) (October 2026)](https://www.uschamber.com/assets/documents/Empowering-Small-Business-The-Impact-of-Technology-on-U.S.-Small-Business-Small-Business-Report-2026.pdf)
 - US Chamber of Commerce Foundation: [Main Street AI Monitor (inaugural) (June 2026)](https://www.uschamberfoundation.org/workforce/half-of-small-business-workers-use-ai-most-to-boost-productivity-not-automate-jobs)
 - Verizon Business: [State of Small Business Survey (5th annual) (October 2024)](https://www.verizon.com/about/news/verizon-business-state-of-small-business-survey-ai), [2025 State of Small Business Survey (May 2025)](https://www.verizon.com/about/news/2025-state-small-business-survey)
