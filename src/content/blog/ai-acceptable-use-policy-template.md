@@ -3,6 +3,7 @@ title: "The One-Page AI Acceptable Use Policy Template"
 seoTitle: "AI Acceptable Use Policy Template | 6 Clauses | David J Forer"
 description: "An AI acceptable use policy template for small firms. 6 clauses, one page, written out in full to copy, and the rules that make people follow it."
 pubDate: 2026-09-23T00:00:00Z
+updatedDate: 2026-12-10T00:00:00Z
 tags: ["ai-governance"]
 heroImage: "/images/blog/ai-acceptable-use-policy-template.webp"
 articleType: "cluster"
@@ -79,9 +80,53 @@ Without the last sentence this clause does nothing, because the incidents you ne
 
 ---
 
+## The Copy-Paste Version for Word or Google Docs
+
+The box below holds the same 6 clauses with the reasoning taken out. Select everything in the box, paste it into a blank Word or Google Doc, and fill the brackets. It is free to use and fits on one page with room for your logo.
+
+> **[Company name] AI Acceptable Use Policy**
+>
+> Effective [date]. Questions about this policy go to [name].
+>
+> **1. Where AI may be used.** AI tools may be used for any work in this firm unless a clause below prohibits it. Drafting, summarizing, research, code, analysis and first versions of client-facing material are all permitted and encouraged.
+>
+> **2. Which tools and accounts.** Work may only be done in the approved tools listed at [location], using your company account. Personal accounts may not be used for company work. To get a new tool approved, ask [name].
+>
+> **3. What may never go in.** Do not put client-identifying material, personal data about any individual, credentials, or anything covered by a confidentiality agreement into a general AI tool. In this firm that means [4 real examples]. When unsure, ask [name] before pasting.
+>
+> **4. You own the output.** Anything you produce with AI is your work and you are answerable for it. Check facts, figures, names and quotes before it leaves the firm. Do not send AI-written material to a client without reading it in full.
+>
+> **5. Tell a client when it matters.** [Choose one: We do not disclose routine AI assistance, in the same way we do not disclose spellcheck. / We tell clients when AI has been used substantially in work delivered to them.] Where a client contract sets its own rule, that rule wins.
+>
+> **6. Say something when it goes wrong.** If client data goes somewhere it should not, or AI output causes a problem, tell [name] the same day. Nobody is disciplined for reporting quickly.
+
+Delete whichever clause 5 option you did not pick before you share it.
+
+For a PDF, use File, then Download, then PDF in Google Docs, or Save as PDF in Word. Keep the approved tool list in its own document and link to it from clause 2, so the policy file never needs reissuing when a tool changes.
+
+---
+
+## Putting It in Your Employee Handbook
+
+If you have a handbook, the policy belongs in it, because that is where a new hire looks on day one. Put it next to the confidentiality section or the section on company systems and devices. Clause 3 leans on the confidentiality rules, and readers expect AI tools to sit alongside the rest of the software they use.
+
+Four changes make it work as a handbook section.
+
+**Use a role title in the handbook.** A handbook outlives the people in it, so write "the operations manager" or "the managing partner" where the template says [name]. Put the person's actual name in the copy you pin in your team channel.
+
+**Point to the live version.** Handbooks get revised once a year at best, and this policy should change whenever an incident or a client contract moves a line. Add one sentence to the handbook section saying the current version lives at [location] and wins if the two differ.
+
+**Carve clause 6 out of your disciplinary section.** Most handbooks have a general discipline policy. If it applies to everything, it quietly cancels the promise that nobody is disciplined for reporting quickly. Add a line saying a same-day report under the AI policy is handled under clause 6.
+
+**Keep the walk-through.** Signing the handbook acknowledgment form covers the paperwork, and people sign it without reading clause 3. New hires still get the 15-minute conversation, with your 4 examples read out loud.
+
+If an employment lawyer drafted your handbook, send them the page before it goes in. Handbook policies interact with state employment rules in ways a one-page template cannot account for.
+
+---
+
 ## Using This as a Company AI Policy Example
 
-The 6 clauses double as a corporate AI policy example for a small firm. Paste them into a Word or Google Doc, fill the brackets, and you have a company AI policy you can circulate the same day. If you search for a generative AI policy template, most of what you find covers the same ground at far greater length. Clauses 1 to 4 are the generative AI acceptable use rules. Clauses 5 and 6 cover the client and incident side that longer documents tend to bury.
+The 6 clauses double as a corporate AI policy example for a small firm. Paste the copy-paste version above into a Word or Google Doc, fill the brackets, and you have a company AI policy you can circulate the same day. If you search for a generative AI policy template, most of what you find covers the same ground at far greater length. Clauses 1 to 4 are the generative AI acceptable use rules. Clauses 5 and 6 cover the client and incident side that longer documents tend to bury.
 
 A few adjustments by organization type.
 
@@ -191,7 +236,11 @@ Deal with the exposure first: which tool, which account, and what was in the doc
 
 ### Is there a Word version of this AI policy template?
 
-Copy the clause text into a Word or Google Doc. It is about 300 words, so formatting takes minutes. Keep the approved tool list in a separate editable file so the policy itself stays stable.
+Yes. The copy-paste version above pastes straight into Word or Google Docs with the headings and bold intact, and either one will save it as a PDF. Keep the approved tool list in a separate editable file so the policy itself stays stable.
+
+### Can I use this AI policy in an employee handbook?
+
+Yes. Put it next to your confidentiality section, swap each [name] for a role title, and point to the live version so the handbook copy never goes stale. Check that your handbook's disciplinary section does not override the no-blame line in clause 6.
 
 ### Can a nonprofit use this AI policy template?
 

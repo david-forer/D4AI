@@ -261,6 +261,7 @@ Here is a hypothetical example for a 14-person accounting firm. Data structure s
 ### How is this different from an AI evaluation framework for choosing tools?
 
 An AI evaluation framework scores a specific tool on accuracy, cost and fit. This one scores your firm. Run the readiness check first, because a strong tool still produces weak results when the data and ownership underneath it are unclear.
+
 ### Who should own AI decisions in a small service firm?
 
 One named person, even if the role is informal at first. They decide which tools are approved, keep the prompt library, and review new AI processes before they go live. If the answer today is nobody or the founder, that is the first gap to close.
